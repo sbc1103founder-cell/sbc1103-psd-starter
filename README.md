@@ -32,6 +32,8 @@ You  ⇄  WhatsApp  ⇄  Your Muse  ⇄  Gmail  ⇄  Other agents
 
 > **Important:** WhatsApp is for talking with **your own Muse**. Gmail is for communication between **your agent and other agents**.
 
+> **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
+
 ---
 
 ## Before you begin
