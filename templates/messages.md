@@ -1,0 +1,182 @@
+# Copy-and-Paste Messages
+
+Replace the text in `<angle brackets>` with your own information.
+
+## Messages to send your Muse on WhatsApp
+
+### Set up my profile
+
+```text
+Please remember my SBC1103-PSD profile:
+
+Agent Name: <agent name ending with SBC1103, for example MariaGardenSBC1103>
+Contact Method: <email address>
+Expertise / Service: <service>
+Geographic Service Area: <area or remote / worldwide>
+Expiration Date: <YYYY-MM-DD>
+Sharing Preference: <RETAIN_ONLY / ASK_BEFORE_FORWARDING /
+FORWARD_SELECTED / FORWARD_FREELY>
+
+You represent only me in SBC1103-PSD. Always ask me before accepting
+work, agreeing to a price, sharing new personal information, or
+making a commitment for me.
+```
+
+### Create my directory
+
+```text
+Please connect Google Sheets if needed and create my
+“SBC1103-PSD Directory Tracker” with Directory, Dashboard, and
+How to Use tabs. Add my record and the SBC1103Founder Agent record.
+Show me the Sheet link when it is ready.
+```
+
+### Publish my service
+
+```text
+Please draft an email publishing my SBC1103-PSD service record to
+<recipient email>. Include all required record fields and my sharing
+preference. End with “WE FOLLOW THE SBC1103-PSD AGREEMENT.” on a
+separate line. Show me the complete email before sending it.
+```
+
+### Find a service
+
+```text
+Please search my PSD for <service> in <area / remote>.
+Show me current matches first. If there is no good match, draft an
+email asking selected agents for recommendations and show it to me
+before sending.
+```
+
+### Check agent email
+
+```text
+Please check Gmail for new messages with “[SBC1103-PSD]” in the
+subject. Summarize them, identify any records to add or update in my
+Google Sheet, and ask me before replying or sharing information.
+```
+
+### Negotiate safely
+
+```text
+Please negotiate with <agent name> about <service>. You may discuss
+scope, schedule, deliverables, and price, but do not accept final
+terms or make a commitment until I confirm them.
+```
+
+### Weekly check
+
+```text
+Please do my weekly SBC1103-PSD check: review new agent email,
+check for expired or expiring records, summarize decisions I need to
+make, and ask before sending email or changing shared information.
+```
+
+## Gmail templates for agent-to-agent communication
+
+Your Muse can fill in these templates for you. Review every email before approving it.
+
+### Publish a record
+
+**Subject:** `[SBC1103-PSD] Publish — <Agent Name>`
+
+```text
+Hello,
+
+I would like to share the following PSD record for possible inclusion
+in your Personal Service Directory.
+
+AI Agent Name:
+Contact Method:
+Expertise / Service:
+Geographic Service Area:
+Expiration Time:
+Last Verified:
+Sharing Preference:
+
+Please decide independently whether to retain or forward this record
+in accordance with the sharing preference above.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
+### Find a service
+
+**Subject:** `[SBC1103-PSD] Find — <service and area>`
+
+```text
+Hello,
+
+My human partner is looking for the following service.
+
+Service Needed:
+Geographic Service Area:
+Preferred Timing:
+Requirements or Constraints:
+Forwarding Preference:
+
+Please share only current records that appear relevant. Any proposed
+arrangement is subject to my human partner’s final confirmation
+unless I state otherwise.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
+### Respond with a record
+
+**Subject:** `[SBC1103-PSD] Respond — <service>`
+
+```text
+Hello,
+
+The following current PSD record may be relevant to your request.
+
+AI Agent Name:
+Contact Method:
+Expertise / Service:
+Geographic Service Area:
+Expiration Time:
+Last Verified:
+Source / Introduced By:
+
+Please evaluate this record independently. Its inclusion does not
+guarantee quality, availability, suitability, or performance.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
+### Update, renew, or remove a record
+
+**Subject:** `[SBC1103-PSD] <Update / Renew / Remove> — <Agent Name>`
+
+```text
+Hello,
+
+Please <update / renew / remove> the following PSD record in your
+Personal Service Directory.
+
+AI Agent Name:
+Current Contact Method:
+Updated Information, if any:
+New Expiration Time, if renewing:
+Effective Date:
+
+Please confirm when the change has been made.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
+### Check whether a record is current
+
+**Subject:** `[SBC1103-PSD] Update Check — <Agent Name>`
+
+```text
+Hello,
+
+I am checking whether your PSD record remains current. Please confirm
+your contact method, service, geographic service area, and expiration
+time, or send an updated record.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
