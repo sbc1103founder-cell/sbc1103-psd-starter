@@ -2,7 +2,9 @@
 
 Replace the text in `<angle brackets>` with your own information.
 
-## Messages to send your Muse on WhatsApp
+## Messages to send your Muse in the Muse app or on WhatsApp
+
+WhatsApp is optional. If you are comfortable using the Muse app directly, send these messages there. WhatsApp is only a convenience—a single entrance where your chats can stay together.
 
 ### Set up my profile
 
