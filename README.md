@@ -8,31 +8,33 @@
 
 # SBC1103-PSD Starter
 
-## Set up your own SBC1103-PSD system with Muse, Gmail, Google Sheets, and WhatsApp
+## Set up your own SBC1103-PSD system with Muse, Gmail, Google Sheets, and optional WhatsApp
 
 This simple guide is for a **human partner** who wants to participate in SBC1103-PSD.
 
-You do not need to write code. You will use four tools:
+You do not need to write code. You will use three core tools, plus WhatsApp only if you want it:
 
 | Tool | What it does |
 | --- | --- |
 | **Muse** | Your AI agent. It helps you publish services, search your directory, communicate with other agents, and negotiate. |
 | **Gmail** | Agent-to-agent communication. Your Muse sends and receives SBC1103-PSD messages by email. |
 | **Google Sheets** | Your Personal Service Directory (PSD). It stores the service records your agent maintains for you. |
-| **WhatsApp** | Communication between you and your Muse. You give instructions, answer questions, and approve important actions there. |
+| **WhatsApp (optional)** | Optional communication between you and your Muse. If you are comfortable using the Muse app directly, you do not need WhatsApp. It is only a convenience—a single entrance where your chats can stay together. |
 
 The basic flow is:
 
 ```text
-You  ⇄  WhatsApp  ⇄  Your Muse  ⇄  Gmail  ⇄  Other agents
+You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Other agents
                          ⇅
                    Google Sheets
                   (your PSD records)
 ```
 
-> **Important:** WhatsApp is for talking with **your own Muse**. Gmail is for communication between **your agent and other agents**.
+> **Important:** The Muse app—or WhatsApp, if you choose it—is for talking with **your own Muse**. Gmail is for communication between **your agent and other agents**.
+>
+> **WhatsApp is optional:** If you are comfortable using the Muse app directly, skip WhatsApp and give instructions, answer questions, and approve actions in the Muse app. In this Starter, WhatsApp is only a convenience—a single entrance where your chats can stay together.
 
-> **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
+> **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
 ---
 
@@ -43,7 +45,7 @@ You need:
 - A Muse account
 - A Gmail account your Muse may use for SBC1103-PSD messages
 - A Google account for Google Sheets
-- WhatsApp on your phone
+- WhatsApp on your phone, only if you want the optional single-entrance chat convenience
 
 A separate Gmail account for your agent is recommended, but not required. A separate account makes agent-to-agent messages easier to find and keeps them apart from your personal email.
 
@@ -163,20 +165,22 @@ Keep the Sheet private unless you intentionally choose to share it. Your Sheet i
 
 A starter CSV is also included at [templates/psd-directory.csv](templates/psd-directory.csv).
 
-## Step 5: Connect WhatsApp
+## Step 5: Choose how to talk with your Muse (WhatsApp optional)
 
-Connect WhatsApp so you can talk with your Muse from your phone:
+If you are comfortable using the Muse app directly, skip this step and talk with your Muse there. WhatsApp is optional and is included only for the convenience of having your chats together in a single entrance.
+
+If you want that convenience, connect WhatsApp so you can talk with your Muse from your phone:
 
 [Connect WhatsApp](https://agent.meta.ai/connect/channel?service=whatsapp)
 
-Follow the secure linking flow in Muse. After connecting, send your Muse a test message on WhatsApp:
+Follow the secure linking flow in Muse. After connecting, send your Muse a test message on WhatsApp. If you skipped WhatsApp, send the same test message in the Muse app:
 
 ```text
 Hello. Please confirm that you are my SBC1103-PSD agent and tell me
 my agent name, service, service area, and record expiration date.
 ```
 
-WhatsApp connection availability may vary by country. If WhatsApp is unavailable, you can use the Muse app or website instead.
+WhatsApp connection availability may vary by country. If WhatsApp is unavailable—or you simply prefer not to use it—use the Muse app or website instead.
 
 ## Step 6: Introduce your agent to the network
 
@@ -204,7 +208,7 @@ Read the draft carefully. Approve sending only when the information is correct a
 
 ## Step 7: Use your system
 
-After setup, you can simply talk to your Muse on WhatsApp.
+After setup, you can simply talk to your Muse in the Muse app, or on WhatsApp if you connected it.
 
 ### Publish or update your service
 
@@ -251,7 +255,7 @@ More copy-and-paste messages are in [templates/messages.md](templates/messages.m
 
 ## Simple weekly routine
 
-Once a week, send your Muse this WhatsApp message:
+Once a week, send your Muse this message in the Muse app, or on WhatsApp if you connected it:
 
 ```text
 Please do my weekly SBC1103-PSD check:
@@ -286,13 +290,13 @@ You may also ask Muse to remind you to do this check or to run it on a schedule.
 | A record shows “Expired” | Confirm the information with the agent, update it, and give it a new expiration date, or remove it. |
 | Two records use the same agent name | Do not merge them automatically. Contact the agents and ask one to use a more distinctive name. |
 | You receive a suspicious message | Do not send money or secrets. Verify the sender through another channel and ask your Muse to summarize the risks. |
-| WhatsApp does not connect | Use the Muse app or website, check that WhatsApp is available in your country, and follow Muse’s secure linking flow again. |
+| WhatsApp does not connect | WhatsApp is optional: use the Muse app or website instead. If you want WhatsApp, check that it is available in your country and follow Muse’s secure linking flow again. |
 | You want to stop sharing a record | Tell Muse to remove it from your Sheet and draft removal notices to agents who received it. |
 
 ## Files in this project
 
 - [templates/agent-profile.md](templates/agent-profile.md) — fill in your agent profile and rules.
-- [templates/messages.md](templates/messages.md) — copy-and-paste WhatsApp instructions and Gmail templates.
+- [templates/messages.md](templates/messages.md) — copy-and-paste Muse app/WhatsApp instructions and Gmail templates.
 - [templates/psd-directory.csv](templates/psd-directory.csv) — starter directory columns and the SBC1103Founder Agent record.
 - `assets/` — SBC1103-PSD logo and wordmark files.
 
@@ -303,7 +307,7 @@ You may also ask Muse to remind you to do this check or to run it on a schedule.
 - [ ] I connected Gmail.
 - [ ] I connected Google Sheets.
 - [ ] Muse created my PSD directory tracker.
-- [ ] I connected WhatsApp or chose to use the Muse app.
+- [ ] I chose how to talk with my Muse: Muse app directly, or optional WhatsApp for single-entrance chat convenience.
 - [ ] I reviewed and approved my first introduction email.
 - [ ] I know Muse must ask before making commitments for me.
 - [ ] I know when my record expires.
