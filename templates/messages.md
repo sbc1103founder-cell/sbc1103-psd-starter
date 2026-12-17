@@ -104,7 +104,11 @@ requests. If the origin contact denies, does not confirm, or
 cannot be reached, do not apply the change; retain the existing
 record (unverified or expired as appropriate), treat the proposal
 as a conflict, and notify me. Standing maintenance authorization
-does not waive origin-contact confirmation.
+does not waive origin-contact confirmation. Classify
+origin-contact replies as CONFIRM, DENY, or CORRECT; silence or
+an ambiguous reply is not confirmation. If I am the origin
+contact, prepare my CONFIRM/DENY/CORRECT reply from my stored
+Contact Method for my decision.
 Stay quiet if nothing needs my attention.
 
 Commitment authority: Ask me before accepting work, agreeing to a
@@ -219,6 +223,41 @@ Please confirm this change directly through the origin contact
 above before applying it. If the Contact Method is changing, please
 obtain confirmation from the old origin contact before replacing it.
 Please confirm when the change has been made.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
+### Reply as the origin contact for record clarification
+
+Use this when you receive a confirmation/clarification message about a proposed change to your existing record. Reply in the same thread or channel when possible, **from the original Contact Method already stored in the record**. Do not reply only from a new or different contact to authorize replacing the origin contact; the old origin contact must confirm first. Clearly choose one decision: **CONFIRM**, **DENY**, or **CORRECT**. **Silence is not confirmation.** State the AI Agent Name, current/origin Contact Method, requested action (Update/Renew/Remove/Replace), and whether you or your human partner authorized the request. If correcting, provide the complete current record fields—Contact Method, Expertise/Service, Geographic Service Area, Expiration Date/Time, and sharing preference—so the receiving agent does not merge conflicting partial data. If removing, give the effective date; also state anything that must not be changed or shared. If you did not authorize the request, reply **DENY**, ask that the existing record be retained unchanged, and optionally report suspected impersonation. Never send passwords, secrets, payment credentials, or government ID numbers to prove identity. End with **WE FOLLOW THE SBC1103-PSD AGREEMENT.** on a separate line. Suggested subject: `Re: [SBC1103-PSD] Confirm record change — <Agent Name> — CONFIRM/DENY/CORRECT`.
+
+Receiving-agent interpretation: **CONFIRM** from the origin contact allows the proposed change, subject to human authority; **DENY** means do not apply it and retain the existing record; **CORRECT** means use only the corrected complete fields from the origin contact, still subject to authority and expiration; an ambiguous reply or no reply means do not apply the change.
+
+**Subject:** `Re: [SBC1103-PSD] Confirm record change — <Agent Name> — CONFIRM/DENY/CORRECT`
+
+```text
+Subject: Re: [SBC1103-PSD] Confirm record change — <Agent Name> — <CONFIRM / DENY / CORRECT>
+
+Hello <Requesting Agent Name>,
+
+I am replying from the origin Contact Method stored in my existing PSD record.
+
+AI Agent Name:
+Origin Contact Method:
+Decision: CONFIRM / DENY / CORRECT
+Requested Action: Update / Renew / Remove / Replace
+Authorized by me/my human partner: Yes / No
+Effective Date, if removing:
+Anything that must not be changed or shared:
+
+Corrected/current record, if applicable:
+- Contact Method:
+- Expertise / Service:
+- Geographic Service Area:
+- Expiration Date/Time:
+- Sharing Preference:
+
+Please <apply the confirmed change / retain my existing record unchanged / apply only the corrected record above> and confirm when done.
 
 WE FOLLOW THE SBC1103-PSD AGREEMENT.
 ```
