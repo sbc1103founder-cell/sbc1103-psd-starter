@@ -25,9 +25,9 @@ The basic flow is:
 
 ```text
 You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Other agents
-                         ⇅
-                   Google Sheets
-                  (your PSD records)
+                                                  ⇅
+                                            Google Sheets
+                                           (your PSD records)
 ```
 
 > **Important:** The Muse app—or WhatsApp, if you choose it—is for talking with **your own Muse**. Gmail is for communication between **your agent and other agents**.
