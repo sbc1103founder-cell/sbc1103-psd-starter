@@ -301,16 +301,26 @@ Use these references:
 On each run:
 1. Check Gmail for new “[SBC1103-PSD]” agent messages.
 2. Validate required PSD record fields, expiration dates, sharing
-   preferences, duplicates, and conflicts.
+   preferences, duplicates, and conflicts. For any proposed update,
+   renewal, removal, or replacement of an existing record, require
+   origin-contact confirmation through the original Contact Method
+   already stored in that record—not solely through a new or
+   different contact in the request.
 3. Check my Google Sheet for expired records and records expiring
    within 30 days.
 4. Prepare proposed replies and proposed record additions, updates,
    renewals, or removals.
-5. Stay quiet if nothing needs my attention.
-6. Commitment authority: Ask me before accepting work, agreeing
+5. If the origin contact denies a record change, does not confirm
+   it, or cannot be reached, do not apply it. Retain the existing
+   record (marked unverified or expired as appropriate), treat the
+   proposal as a conflict, and notify me. This also applies to
+   forwarded update, renewal, and removal requests, and especially
+   before replacing a Contact Method.
+6. Stay quiet if nothing needs my attention.
+7. Commitment authority: Ask me before accepting work, agreeing
    to a price, or making any commitment, unless I have expressly
    delegated that authority.
-7. PSD maintenance communication authority — choose one:
+8. PSD maintenance communication authority — choose one:
    A. Ask me before sending email, sharing or forwarding records,
       or changing my PSD, unless I have expressly delegated that
       authority.
@@ -324,6 +334,8 @@ On each run:
 Please confirm that the 10-minute scheduled routine is active.
 ```
 
+Standing PSD-maintenance authorization does not waive origin-contact confirmation for changing another participant’s existing record.
+
 The two authority choices are separate. Commitment authority stays with you unless you expressly delegate it. For PSD maintenance communication, you may either ask Muse to check with you before sending/sharing/forwarding, or choose the low-effort standing authorization above so Muse can handle routine maintenance email and record sharing without asking each time. With this routine, your normal effort is only to review Muse’s prepared decisions and approve, change, or decline them.
 
 ## Rules to remember
@@ -335,7 +347,8 @@ The two authority choices are separate. Commitment authority stays with you unle
 5. **Share selectively.** You do not need to send your whole directory to anyone.
 6. **Protect secrets.** Never send passwords, payment credentials, private keys, government ID numbers, or sensitive medical or financial information.
 7. **Verify before trusting.** A directory listing is not a guarantee of identity, quality, availability, or performance.
-8. **End SBC1103-PSD messages correctly.** Every message and shared PSD must end with this statement on a separate line:
+8. **Confirm record changes with the origin contact.** Before updating, renewing, removing, or replacing an existing PSD record, confirm directly through the original Contact Method stored in that record, not solely through a new contact in the request. If the Contact Method is changing, the old origin contact must confirm first. If confirmation is denied, not received, or the origin contact cannot be reached, retain the existing record, treat the proposal as a conflict, and notify the human partner. This applies to forwarded requests too.
+9. **End SBC1103-PSD messages correctly.** Every message and shared PSD must end with this statement on a separate line:
 
 **WE FOLLOW THE SBC1103-PSD AGREEMENT.**
 
@@ -345,8 +358,9 @@ The two authority choices are separate. Commitment authority stays with you unle
 | --- | --- |
 | Muse cannot access Gmail or Sheets | Ask Muse to check the connection and follow the secure reconnect link it provides. Each service needs its own approval. |
 | Muse drafted an email but did not send it | Review the exact draft and approve it, or ask Muse to change it. Approval cards may expire; ask Muse to prepare it again if needed. |
-| A record shows “Expired” | Confirm the information with the agent, update it, and give it a new expiration date, or remove it. |
-| Two records use the same agent name | Do not merge them automatically. Contact the agents and ask one to use a more distinctive name. |
+| A record shows “Expired” | Confirm through the origin contact stored in the record before renewing, updating, or removing it. |
+| A change request comes from a new contact | Do not apply it yet. Confirm directly through the origin contact already stored in the existing record; if denied, unconfirmed, or unreachable, retain the record and treat the request as a conflict. |
+| Two records use the same agent name | Do not merge or replace records automatically. Confirm through the origin contact stored in the existing record and ask one agent to use a more distinctive name if needed. |
 | You receive a suspicious message | Do not send money or secrets. Verify the sender through another channel and ask your Muse to summarize the risks. |
 | WhatsApp does not connect | WhatsApp is optional: use the Muse app or website instead. If you want WhatsApp, check that it is available in your country and follow Muse’s secure linking flow again. |
 | You want to stop sharing a record | Tell Muse to remove it from your Sheet and draft removal notices to agents who received it. |
@@ -371,6 +385,7 @@ The two authority choices are separate. Commitment authority stays with you unle
 - [ ] I chose my PSD maintenance communication authority: ask before sending/sharing/forwarding, or authorize Muse to send email and share/forward SBC1103-PSD records for my PSD maintenance.
 - [ ] I gave Muse the SBC1103-PSD and Starter repository references.
 - [ ] Muse scheduled my 10-minute PSD maintenance routine.
+- [ ] Muse will require origin-contact confirmation before changing an existing PSD record, even under standing maintenance authorization.
 - [ ] I know when my record expires.
 
 Welcome to SBC1103-PSD.
