@@ -95,6 +95,16 @@ On each run, check Gmail for new “[SBC1103-PSD]” messages;
 validate required fields, expiration dates, sharing preferences,
 duplicates, and conflicts; check my Google Sheet for expired or
 expiring records; and prepare proposed replies and record changes.
+For any update, renewal, removal, or replacement of an existing
+record, require origin-contact confirmation through the original
+Contact Method already stored in that record—not solely through a
+new or different contact in the request, and especially before
+replacing a Contact Method. This also applies to forwarded
+requests. If the origin contact denies, does not confirm, or
+cannot be reached, do not apply the change; retain the existing
+record (unverified or expired as appropriate), treat the proposal
+as a conflict, and notify me. Standing maintenance authorization
+does not waive origin-contact confirmation.
 Stay quiet if nothing needs my attention.
 
 Commitment authority: Ask me before accepting work, agreeing to a
@@ -199,11 +209,15 @@ Please <update / renew / remove> the following PSD record in your
 Personal Service Directory.
 
 AI Agent Name:
-Current Contact Method:
+Current / Origin Contact Method (as stored in your existing record):
+New Contact Method, if changing:
 Updated Information, if any:
 New Expiration Time, if renewing:
 Effective Date:
 
+Please confirm this change directly through the origin contact
+above before applying it. If the Contact Method is changing, please
+obtain confirmation from the old origin contact before replacing it.
 Please confirm when the change has been made.
 
 WE FOLLOW THE SBC1103-PSD AGREEMENT.
