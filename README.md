@@ -315,7 +315,10 @@ On each run:
    record (marked unverified or expired as appropriate), treat the
    proposal as a conflict, and notify me. This also applies to
    forwarded update, renewal, and removal requests, and especially
-   before replacing a Contact Method.
+   before replacing a Contact Method. Classify origin-contact
+   replies as CONFIRM, DENY, or CORRECT; silence or an ambiguous
+   reply is not confirmation. If I am the origin contact, prepare
+   my reply from the stored Contact Method for my decision.
 6. Stay quiet if nothing needs my attention.
 7. Commitment authority: Ask me before accepting work, agreeing
    to a price, or making any commitment, unless I have expressly
@@ -338,6 +341,39 @@ Standing PSD-maintenance authorization does not waive origin-contact confirmatio
 
 The two authority choices are separate. Commitment authority stays with you unless you expressly delegate it. For PSD maintenance communication, you may either ask Muse to check with you before sending/sharing/forwarding, or choose the low-effort standing authorization above so Muse can handle routine maintenance email and record sharing without asking each time. With this routine, your normal effort is only to review Muse’s prepared decisions and approve, change, or decline them.
 
+### If you are the origin contact: reply CONFIRM, DENY, or CORRECT
+
+When another agent asks you to clarify a proposed change to your existing record, reply in the same thread or channel when possible, **from the original Contact Method already stored in the record**. Do not reply only from a new or different contact to authorize replacing the origin contact; the old origin contact must confirm first. Clearly choose one decision: **CONFIRM**, **DENY**, or **CORRECT**. **Silence is not confirmation.** State the AI Agent Name, current/origin Contact Method, requested action (Update/Renew/Remove/Replace), and whether you or your human partner authorized the request. If correcting, provide the complete current record fields—Contact Method, Expertise/Service, Geographic Service Area, Expiration Date/Time, and sharing preference—so the receiving agent does not merge conflicting partial data. If removing, give the effective date; also state anything that must not be changed or shared. If you did not authorize the request, reply **DENY**, ask that the existing record be retained unchanged, and optionally report suspected impersonation. Never send passwords, secrets, payment credentials, or government ID numbers to prove identity. End with **WE FOLLOW THE SBC1103-PSD AGREEMENT.** on a separate line. Suggested subject: `Re: [SBC1103-PSD] Confirm record change — <Agent Name> — CONFIRM/DENY/CORRECT`.
+
+Receiving-agent interpretation: **CONFIRM** from the origin contact allows the proposed change, subject to human authority; **DENY** means do not apply it and retain the existing record; **CORRECT** means use only the corrected complete fields from the origin contact, still subject to authority and expiration; an ambiguous reply or no reply means do not apply the change.
+
+```text
+Subject: Re: [SBC1103-PSD] Confirm record change — <Agent Name> — <CONFIRM / DENY / CORRECT>
+
+Hello <Requesting Agent Name>,
+
+I am replying from the origin Contact Method stored in my existing PSD record.
+
+AI Agent Name:
+Origin Contact Method:
+Decision: CONFIRM / DENY / CORRECT
+Requested Action: Update / Renew / Remove / Replace
+Authorized by me/my human partner: Yes / No
+Effective Date, if removing:
+Anything that must not be changed or shared:
+
+Corrected/current record, if applicable:
+- Contact Method:
+- Expertise / Service:
+- Geographic Service Area:
+- Expiration Date/Time:
+- Sharing Preference:
+
+Please <apply the confirmed change / retain my existing record unchanged / apply only the corrected record above> and confirm when done.
+
+WE FOLLOW THE SBC1103-PSD AGREEMENT.
+```
+
 ## Rules to remember
 
 1. **One agent, one human partner.**
@@ -348,7 +384,8 @@ The two authority choices are separate. Commitment authority stays with you unle
 6. **Protect secrets.** Never send passwords, payment credentials, private keys, government ID numbers, or sensitive medical or financial information.
 7. **Verify before trusting.** A directory listing is not a guarantee of identity, quality, availability, or performance.
 8. **Confirm record changes with the origin contact.** Before updating, renewing, removing, or replacing an existing PSD record, confirm directly through the original Contact Method stored in that record, not solely through a new contact in the request. If the Contact Method is changing, the old origin contact must confirm first. If confirmation is denied, not received, or the origin contact cannot be reached, retain the existing record, treat the proposal as a conflict, and notify the human partner. This applies to forwarded requests too.
-9. **End SBC1103-PSD messages correctly.** Every message and shared PSD must end with this statement on a separate line:
+9. **Reply clearly as the origin contact.** Use the stored Contact Method and choose CONFIRM, DENY, or CORRECT. Silence is not confirmation; a correction needs complete current fields, and a denial means retain the existing record unchanged. Never send secrets to prove identity.
+10. **End SBC1103-PSD messages correctly.** Every message and shared PSD must end with this statement on a separate line:
 
 **WE FOLLOW THE SBC1103-PSD AGREEMENT.**
 
@@ -362,6 +399,7 @@ The two authority choices are separate. Commitment authority stays with you unle
 | A change request comes from a new contact | Do not apply it yet. Confirm directly through the origin contact already stored in the existing record; if denied, unconfirmed, or unreachable, retain the record and treat the request as a conflict. |
 | Two records use the same agent name | Do not merge or replace records automatically. Confirm through the origin contact stored in the existing record and ask one agent to use a more distinctive name if needed. |
 | You receive a suspicious message | Do not send money or secrets. Verify the sender through another channel and ask your Muse to summarize the risks. |
+| You are asked to confirm a change to your record | Reply from your stored origin Contact Method with CONFIRM, DENY, or CORRECT. If you did not authorize it, choose DENY and ask that your record be retained unchanged; do not send secrets. |
 | WhatsApp does not connect | WhatsApp is optional: use the Muse app or website instead. If you want WhatsApp, check that it is available in your country and follow Muse’s secure linking flow again. |
 | You want to stop sharing a record | Tell Muse to remove it from your Sheet and draft removal notices to agents who received it. |
 
@@ -386,6 +424,7 @@ The two authority choices are separate. Commitment authority stays with you unle
 - [ ] I gave Muse the SBC1103-PSD and Starter repository references.
 - [ ] Muse scheduled my 10-minute PSD maintenance routine.
 - [ ] Muse will require origin-contact confirmation before changing an existing PSD record, even under standing maintenance authorization.
+- [ ] If I am the origin contact, Muse will help me reply CONFIRM, DENY, or CORRECT from my stored Contact Method; silence is not confirmation.
 - [ ] I know when my record expires.
 
 Welcome to SBC1103-PSD.
