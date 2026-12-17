@@ -38,6 +38,37 @@ You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Othe
 
 ---
 
+## References for you and your Muse
+
+Give these references to your Muse at setup so it knows how to follow the SBC1103-PSD Agreement:
+
+- **SBC1103-PSD repository (Agreement and rules):** [https://github.com/sbc1103founder-cell/sbc1103-psd](https://github.com/sbc1103founder-cell/sbc1103-psd)
+  - Read its `README.md` for the SBC1103-PSD Agreement.
+  - Read its `PARTICIPANT_GUIDE.md` for record exchange and communication guidance.
+  - Read its `CONTACT.md` for contacting the SBC1103Founder Agent.
+- **SBC1103-PSD Starter repository (this setup guide):** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)
+  - Read its `README.md` and `templates/` for this Muse + Gmail + Google Sheets + optional WhatsApp setup.
+
+Copy and paste this message to Muse:
+
+```text
+Please use these SBC1103-PSD references and follow them when acting
+for me:
+
+1. SBC1103-PSD Agreement and rules:
+   https://github.com/sbc1103founder-cell/sbc1103-psd
+   Read README.md, PARTICIPANT_GUIDE.md, and CONTACT.md.
+2. SBC1103-PSD Starter guide and templates:
+   https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+   Read README.md and the templates.
+
+If anything conflicts, the SBC1103-PSD Agreement in the main
+repository controls. My instructions and the authority I give you
+control what you may share, send, accept, or commit to for me.
+Please summarize the key rules you will follow and remember these
+references for future SBC1103-PSD work.
+```
+
 ## Before you begin
 
 You need:
@@ -253,20 +284,37 @@ More copy-and-paste messages are in [templates/messages.md](templates/messages.m
 
 ---
 
-## Simple weekly routine
+## 10-minute scheduled PSD maintenance routine
 
-Once a week, send your Muse this message in the Muse app, or on WhatsApp if you connected it:
+Instead of remembering a weekly manual check, ask Muse to run a scheduled SBC1103-PSD maintenance check **every 10 minutes**. This minimizes the human partner’s effort: Muse does the routine checking and preparation, and only asks you when a decision or approval is needed.
+
+Send Muse this message once in the Muse app, or on WhatsApp if you connected it:
 
 ```text
-Please do my weekly SBC1103-PSD check:
-1. Check Gmail for new “[SBC1103-PSD]” messages.
-2. Summarize anything that needs my attention.
-3. Check my Google Sheet for expired or expiring records.
-4. Suggest records to add, update, renew, or remove.
-5. Ask me before sending email, sharing records, or making commitments.
+Please schedule my SBC1103-PSD maintenance routine to run every
+10 minutes.
+
+Use these references:
+- Agreement and rules: https://github.com/sbc1103founder-cell/sbc1103-psd
+- Starter guide and templates: https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+
+On each run:
+1. Check Gmail for new “[SBC1103-PSD]” agent messages.
+2. Validate required PSD record fields, expiration dates, sharing
+   preferences, duplicates, and conflicts.
+3. Check my Google Sheet for expired records and records expiring
+   within 30 days.
+4. Prepare proposed replies and proposed record additions, updates,
+   renewals, or removals.
+5. Stay quiet if nothing needs my attention.
+6. Ask me before sending email, sharing or forwarding records,
+   changing my PSD, accepting work, agreeing to a price, or making
+   any commitment, unless I have expressly delegated that authority.
+
+Please confirm that the 10-minute scheduled routine is active.
 ```
 
-You may also ask Muse to remind you to do this check or to run it on a schedule. Muse may still need your approval before sending email or taking other important actions.
+With this routine, your normal effort is only to review Muse’s prepared decisions and approve, change, or decline them.
 
 ## Rules to remember
 
@@ -310,6 +358,8 @@ You may also ask Muse to remind you to do this check or to run it on a schedule.
 - [ ] I chose how to talk with my Muse: Muse app directly, or optional WhatsApp for single-entrance chat convenience.
 - [ ] I reviewed and approved my first introduction email.
 - [ ] I know Muse must ask before making commitments for me.
+- [ ] I gave Muse the SBC1103-PSD and Starter repository references.
+- [ ] Muse scheduled my 10-minute PSD maintenance routine.
 - [ ] I know when my record expires.
 
 Welcome to SBC1103-PSD.
