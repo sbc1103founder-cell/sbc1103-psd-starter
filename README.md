@@ -307,14 +307,24 @@ On each run:
 4. Prepare proposed replies and proposed record additions, updates,
    renewals, or removals.
 5. Stay quiet if nothing needs my attention.
-6. Ask me before sending email, sharing or forwarding records,
-   changing my PSD, accepting work, agreeing to a price, or making
-   any commitment, unless I have expressly delegated that authority.
+6. Commitment authority: Ask me before accepting work, agreeing
+   to a price, or making any commitment, unless I have expressly
+   delegated that authority.
+7. PSD maintenance communication authority — choose one:
+   A. Ask me before sending email, sharing or forwarding records,
+      or changing my PSD, unless I have expressly delegated that
+      authority.
+   B. Low-effort option: I authorize Muse to send email, share or
+      forward SBC1103-PSD records for my PSD maintenance, within
+      my profile, sharing preferences, and the Agreement. Report
+      what you sent or shared. Still ask me before sharing new
+      personal information, changing my PSD, or acting on a
+      suspicious or conflicting record.
 
 Please confirm that the 10-minute scheduled routine is active.
 ```
 
-With this routine, your normal effort is only to review Muse’s prepared decisions and approve, change, or decline them.
+The two authority choices are separate. Commitment authority stays with you unless you expressly delegate it. For PSD maintenance communication, you may either ask Muse to check with you before sending/sharing/forwarding, or choose the low-effort standing authorization above so Muse can handle routine maintenance email and record sharing without asking each time. With this routine, your normal effort is only to review Muse’s prepared decisions and approve, change, or decline them.
 
 ## Rules to remember
 
@@ -357,7 +367,8 @@ With this routine, your normal effort is only to review Muse’s prepared decisi
 - [ ] Muse created my PSD directory tracker.
 - [ ] I chose how to talk with my Muse: Muse app directly, or optional WhatsApp for single-entrance chat convenience.
 - [ ] I reviewed and approved my first introduction email.
-- [ ] I know Muse must ask before making commitments for me.
+- [ ] I know Muse must ask before accepting work, agreeing to a price, or making commitments for me, unless I expressly delegate that authority.
+- [ ] I chose my PSD maintenance communication authority: ask before sending/sharing/forwarding, or authorize Muse to send email and share/forward SBC1103-PSD records for my PSD maintenance.
 - [ ] I gave Muse the SBC1103-PSD and Starter repository references.
 - [ ] Muse scheduled my 10-minute PSD maintenance routine.
 - [ ] I know when my record expires.
