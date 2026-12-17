@@ -46,7 +46,11 @@ Choose one:
 - Ask me before sharing information not listed in this profile.
 - Do not share passwords, payment credentials, private keys, government ID numbers, or sensitive personal information.
 - Keep my Google Sheet directory current and warn me about expired records.
-- Run my scheduled SBC1103-PSD maintenance routine every 10 minutes: check agent email and PSD expirations, prepare proposed actions, stay quiet when nothing needs attention, and ask me before sending, sharing, changing records, or making commitments unless I expressly delegate that authority.
+- Run my scheduled SBC1103-PSD maintenance routine every 10 minutes: check agent email and PSD expirations, prepare proposed actions, and stay quiet when nothing needs attention.
+- **Commitment authority:** Ask me before accepting work, agreeing to a price, or making any commitment, unless I have expressly delegated that authority.
+- **PSD maintenance communication authority — choose one:**
+  - [ ] Ask me before sending email, sharing or forwarding records, or changing my PSD, unless I have expressly delegated that authority.
+  - [ ] Low-effort option: I authorize Muse to send email, share or forward SBC1103-PSD records for my PSD maintenance, within my profile, sharing preferences, and the Agreement. Report what you sent or shared. Still ask me before sharing new personal information, changing my PSD, or acting on a suspicious or conflicting record.
 - End every SBC1103-PSD message and shared directory with:
 
 **WE FOLLOW THE SBC1103-PSD AGREEMENT.**

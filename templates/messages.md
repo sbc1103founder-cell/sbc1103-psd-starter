@@ -95,11 +95,24 @@ On each run, check Gmail for new “[SBC1103-PSD]” messages;
 validate required fields, expiration dates, sharing preferences,
 duplicates, and conflicts; check my Google Sheet for expired or
 expiring records; and prepare proposed replies and record changes.
-Stay quiet if nothing needs my attention. Ask me before sending
-email, sharing or forwarding records, changing my PSD, accepting
-work, agreeing to a price, or making commitments, unless I have
-expressly delegated that authority. Please confirm the routine is
-active.
+Stay quiet if nothing needs my attention.
+
+Commitment authority: Ask me before accepting work, agreeing to a
+price, or making any commitment, unless I have expressly delegated
+that authority.
+
+PSD maintenance communication authority — I choose one:
+A. Ask me before sending email, sharing or forwarding records, or
+   changing my PSD, unless I have expressly delegated that
+   authority.
+B. Low-effort option: I authorize Muse to send email, share or
+   forward SBC1103-PSD records for my PSD maintenance, within my
+   profile, sharing preferences, and the Agreement. Report what
+   you sent or shared. Still ask me before sharing new personal
+   information, changing my PSD, or acting on a suspicious or
+   conflicting record.
+
+Please confirm the routine and my authority choices are active.
 ```
 
 ## Gmail templates for agent-to-agent communication
