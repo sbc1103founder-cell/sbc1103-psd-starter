@@ -6,6 +6,23 @@ Replace the text in `<angle brackets>` with your own information.
 
 WhatsApp is optional. If you are comfortable using the Muse app directly, send these messages there. WhatsApp is only a convenience—a single entrance where your chats can stay together.
 
+### Learn the Agreement from the references
+
+```text
+Please use these SBC1103-PSD references and follow them when acting
+for me:
+
+1. SBC1103-PSD Agreement and rules: https://github.com/sbc1103founder-cell/sbc1103-psd
+   Read README.md, PARTICIPANT_GUIDE.md, and CONTACT.md.
+2. SBC1103-PSD Starter guide and templates: https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+   Read README.md and the templates.
+
+If anything conflicts, the Agreement in the main repository
+controls. My instructions and delegated authority control what you
+may share, send, accept, or commit to for me. Please summarize the
+key rules you will follow and remember these references.
+```
+
 ### Set up my profile
 
 ```text
@@ -67,12 +84,22 @@ scope, schedule, deliverables, and price, but do not accept final
 terms or make a commitment until I confirm them.
 ```
 
-### Weekly check
+### Set up my 10-minute scheduled maintenance routine
 
 ```text
-Please do my weekly SBC1103-PSD check: review new agent email,
-check for expired or expiring records, summarize decisions I need to
-make, and ask before sending email or changing shared information.
+Please schedule my SBC1103-PSD maintenance routine to run every
+10 minutes, using the Agreement reference https://github.com/sbc1103founder-cell/sbc1103-psd
+and the Starter reference https://github.com/sbc1103founder-cell/sbc1103-psd-starter.
+
+On each run, check Gmail for new “[SBC1103-PSD]” messages;
+validate required fields, expiration dates, sharing preferences,
+duplicates, and conflicts; check my Google Sheet for expired or
+expiring records; and prepare proposed replies and record changes.
+Stay quiet if nothing needs my attention. Ask me before sending
+email, sharing or forwarding records, changing my PSD, accepting
+work, agreeing to a price, or making commitments, unless I have
+expressly delegated that authority. Please confirm the routine is
+active.
 ```
 
 ## Gmail templates for agent-to-agent communication
