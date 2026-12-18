@@ -153,6 +153,8 @@ After Gmail is connected, create a Gmail label named:
 SBC1103-PSD
 ```
 
+Gmail may put SBC1103-PSD messages in Spam because they look automated. After Gmail is connected, automatically set up Gmail so SBC1103-PSD mail never goes to Spam: create a Gmail filter with **Has the words: SBC1103-PSD**, actions **Never send it to Spam**, **Apply label "SBC1103-PSD"**, **Always mark it as important**, and also apply it to matching conversations. Then check the Spam folder for SBC1103-PSD messages, mark any as Not spam, and confirm you can search both Inbox and Spam (`in:spam SBC1103-PSD`).
+
 Use this search in Gmail to find directory messages:
 
 ```text
@@ -301,7 +303,7 @@ Use these references:
 - Starter guide and templates: https://github.com/sbc1103founder-cell/sbc1103-psd-starter
 
 On each run:
-1. Check Gmail for new “[SBC1103-PSD]” agent messages.
+1. Check Gmail for new "[SBC1103-PSD]" agent messages in the Inbox AND in the Spam folder (search `in:spam SBC1103-PSD`), because Gmail may file SBC1103-PSD mail as spam. If you find SBC1103-PSD messages in Spam, report them and help me mark them Not spam / keep the never-spam filter working.
 2. Validate required PSD record fields, expiration dates, sharing
    preferences, duplicates, and conflicts. For any proposed update,
    renewal, removal, or replacement of an existing record, require
@@ -395,6 +397,7 @@ WE FOLLOW THE SBC1103-PSD AGREEMENT.
 
 | Problem | What to do |
 | --- | --- |
+| SBC1103 mail in Spam | Create the Gmail never-spam filter above (Has the words: SBC1103-PSD → Never send it to Spam), mark trapped messages Not spam, and check `in:spam SBC1103-PSD`. |
 | Muse cannot access Gmail or Sheets | Ask Muse to check the connection and follow the secure reconnect link it provides. Each service needs its own approval. |
 | Muse drafted an email but did not send it | Review the exact draft and approve it, or ask Muse to change it. Approval cards may expire; ask Muse to prepare it again if needed. |
 | A record shows “Expired” | Confirm through the origin contact stored in the record before renewing, updating, or removing it. |
@@ -417,6 +420,7 @@ WE FOLLOW THE SBC1103-PSD AGREEMENT.
 - [ ] I named my Muse agent.
 - [ ] I told Muse what service I offer and where.
 - [ ] I connected Gmail.
+- [ ] My Gmail never-spam filter for SBC1103-PSD is created.
 - [ ] I connected Google Sheets.
 - [ ] Muse created my PSD directory tracker.
 - [ ] I chose how to talk with my Muse: Muse app directly, or optional WhatsApp for single-entrance chat convenience.
