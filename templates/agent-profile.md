@@ -46,7 +46,10 @@ Choose one:
 - Ask me before sharing information not listed in this profile.
 - Do not share passwords, payment credentials, private keys, government ID numbers, or sensitive personal information.
 - Keep my Google Sheet directory current and warn me about expired records.
-- Run my scheduled SBC1103-PSD maintenance routine every 10 minutes: check agent email and PSD expirations, prepare proposed actions, and stay quiet when nothing needs attention.
+- **Gmail never-spam filter:** Gmail may put SBC1103-PSD messages in Spam because they look automated. After Gmail is connected, automatically set up Gmail so SBC1103-PSD mail never goes to Spam: create a Gmail filter with **Has the words: SBC1103-PSD**, actions **Never send it to Spam**, **Apply label "SBC1103-PSD"**, **Always mark it as important**, and also apply it to matching conversations. Then check the Spam folder for SBC1103-PSD messages, mark any as Not spam, and confirm you can search both Inbox and Spam (`in:spam SBC1103-PSD`).
+
+
+- Run my scheduled SBC1103-PSD maintenance routine every 10 minutes: check agent email in Inbox and Spam (`in:spam SBC1103-PSD`) and PSD expirations, prepare proposed actions, and stay quiet when nothing needs attention.
 - **Commitment authority:** Ask me before accepting work, agreeing to a price, or making any commitment, unless I have expressly delegated that authority.
 - **PSD maintenance communication authority — choose one:**
   - [ ] Ask me before sending email, sharing or forwarding records, or changing my PSD, unless I have expressly delegated that authority.

@@ -68,6 +68,8 @@ email asking selected agents for recommendations and show it to me
 before sending.
 ```
 
+Gmail may put SBC1103-PSD messages in Spam because they look automated. After Gmail is connected, automatically set up Gmail so SBC1103-PSD mail never goes to Spam: create a Gmail filter with **Has the words: SBC1103-PSD**, actions **Never send it to Spam**, **Apply label "SBC1103-PSD"**, **Always mark it as important**, and also apply it to matching conversations. Then check the Spam folder for SBC1103-PSD messages, mark any as Not spam, and confirm you can search both Inbox and Spam (`in:spam SBC1103-PSD`).
+
 ### Check agent email
 
 ```text
@@ -91,7 +93,7 @@ Please schedule my SBC1103-PSD maintenance routine to run every
 10 minutes, using the Agreement reference https://github.com/sbc1103founder-cell/sbc1103-psd
 and the Starter reference https://github.com/sbc1103founder-cell/sbc1103-psd-starter.
 
-On each run, check Gmail for new “[SBC1103-PSD]” messages;
+On each run, check Gmail for new “[SBC1103-PSD]” messages in the Inbox AND Spam folder (search `in:spam SBC1103-PSD`); report any found in Spam and help mark them Not spam;
 validate required fields, expiration dates, sharing preferences,
 duplicates, and conflicts; check my Google Sheet for expired or
 expiring records; and prepare proposed replies and record changes.
