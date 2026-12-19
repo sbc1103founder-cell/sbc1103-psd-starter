@@ -40,6 +40,10 @@ You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Othe
 
 ---
 
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
 ## References for you and your Muse
 
 Give these references to your Muse at setup so it knows how to follow the SBC1103-PSD Agreement:
