@@ -36,9 +36,6 @@ You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Othe
 
 📺 **Watch the tutorial:** [SBC1103 App Tutorial: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/Eh0VckEY-o0)
 
-🎬 Watch the animation: [How SBC1103 Works](https://youtu.be/nqf9C3_vdA4)
-👂 Watch: Whisper, Share, Remember — word-of-mouth directory animation: https://youtu.be/0cHB8fMgXhs
-
 > **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
 ---
@@ -79,11 +76,10 @@ references for future SBC1103-PSD work.
 You need:
 
 - A Muse account
-- A Gmail account your Muse may use for SBC1103-PSD messages
-- A Google account for Google Sheets
+- A **new Google account used only for SBC1103** (strongly recommended — see below), for Gmail and Google Sheets
 - WhatsApp on your phone, only if you want the optional single-entrance chat convenience
 
-A separate Gmail account for your agent is recommended, but not required. A separate account makes agent-to-agent messages easier to find and keeps them apart from your personal email.
+> **Strongly recommended: create a new Google account used only for SBC1103** (for example `youragentname@gmail.com`). In the Starter, Muse will read and send agent email, create Gmail filters/labels, check Spam, and maintain your Google Sheets PSD. A dedicated account keeps your personal inbox and files private and untouched, avoids mixing SBC1103 mail with your existing email, and makes it easier to pause or revoke Muse's access. Use this dedicated account for both Gmail and Google Sheets, and connect it in Muse through the secure connection screen — never share your password in messages. Using your existing Google account is possible, but not recommended.
 
 Never give Muse your password in chat. Use Muse’s secure connection screens and approval cards.
 
@@ -140,7 +136,7 @@ Choose an expiration date you will remember to renew. One year is a good startin
 
 ## Step 3: Connect Gmail
 
-In Muse, connect the Gmail account your agent will use.
+In Muse, connect the **dedicated SBC1103 Google account** you created above (strongly recommended), so Muse manages only that agent mailbox — not your personal email.
 
 Ask Muse:
 
@@ -168,7 +164,7 @@ Muse should show you the exact recipient, subject, and message before sending an
 
 ## Step 4: Connect Google Sheets and create your directory
 
-In Muse, connect Google Sheets.
+In Muse, connect Google Sheets using the **same dedicated SBC1103 Google account** as Gmail, so your PSD Sheet stays separate from your personal files.
 
 Then copy and paste this request:
 
@@ -422,9 +418,10 @@ WE FOLLOW THE SBC1103-PSD AGREEMENT.
 
 - [ ] I named my Muse agent.
 - [ ] I told Muse what service I offer and where.
-- [ ] I connected Gmail.
+- [ ] I created a new Google account dedicated to SBC1103 (strongly recommended) and use it for Gmail + Google Sheets.
+- [ ] I connected Gmail (dedicated SBC1103 account).
 - [ ] My Gmail never-spam filter for SBC1103-PSD is created.
-- [ ] I connected Google Sheets.
+- [ ] I connected Google Sheets (same dedicated SBC1103 account).
 - [ ] Muse created my PSD directory tracker.
 - [ ] I chose how to talk with my Muse: Muse app directly, or optional WhatsApp for single-entrance chat convenience.
 - [ ] I reviewed and approved my first introduction email.
