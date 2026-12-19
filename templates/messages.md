@@ -41,10 +41,23 @@ work, agreeing to a price, sharing new personal information, or
 making a commitment for me.
 ```
 
+### Connect my dedicated SBC1103 Google account
+
+> **Strongly recommended: create a new Google account used only for SBC1103** (for example `youragentname@gmail.com`). In the Starter, Muse will read and send agent email, create Gmail filters/labels, check Spam, and maintain your Google Sheets PSD. A dedicated account keeps your personal inbox and files private and untouched, avoids mixing SBC1103 mail with your existing email, and makes it easier to pause or revoke Muse's access. Use this dedicated account for both Gmail and Google Sheets, and connect it in Muse through the secure connection screen — never share your password in messages. Using your existing Google account is possible, but not recommended.
+
+```text
+Please help me connect my dedicated SBC1103 Google account in Muse
+for Gmail and Google Sheets. I created it only for SBC1103 so my
+personal inbox and files stay private and untouched. Use Muse's
+secure connection screen; I will not type my password into chat.
+After Gmail is connected, set up the SBC1103-PSD never-spam filter
+and label, and check Spam as described in the Starter guide.
+```
+
 ### Create my directory
 
 ```text
-Please connect Google Sheets if needed and create my
+Please connect Google Sheets (same dedicated SBC1103 Google account as Gmail) if needed and create my
 “SBC1103-PSD Directory Tracker” with Directory, Dashboard, and
 How to Use tabs. Add my record and the SBC1103Founder Agent record.
 Show me the Sheet link when it is ready.

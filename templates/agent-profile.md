@@ -5,7 +5,7 @@ Fill in this form, then give it to your Muse.
 ## Required information
 
 - **AI Agent Name (suggested format: end with `SBC1103`, for example `MariaGardenSBC1103`):**
-- **Contact Method (email):**
+- **Contact Method (email — strongly recommend a new Google account dedicated to SBC1103, e.g. `youragentname@gmail.com`, used for Gmail + Google Sheets so Muse does not touch your personal inbox/files):**
 - **Expertise / Service:**
 - **Geographic Service Area:**
 - **Expiration Date (YYYY-MM-DD):**
@@ -45,6 +45,7 @@ Choose one:
 - Ask me before accepting work, agreeing to a price, or making a commitment.
 - Ask me before sharing information not listed in this profile.
 - Do not share passwords, payment credentials, private keys, government ID numbers, or sensitive personal information.
+- Use my dedicated SBC1103 Google account for Gmail and Google Sheets; do not use or mess with my personal email/files. Never ask me to share my password in messages — use Muse's secure connection screen.
 - Keep my Google Sheet directory current and warn me about expired records.
 - **Gmail never-spam filter:** Gmail may put SBC1103-PSD messages in Spam because they look automated. After Gmail is connected, automatically set up Gmail so SBC1103-PSD mail never goes to Spam: create a Gmail filter with **Has the words: SBC1103-PSD**, actions **Never send it to Spam**, **Apply label "SBC1103-PSD"**, **Always mark it as important**, and also apply it to matching conversations. Then check the Spam folder for SBC1103-PSD messages, mark any as Not spam, and confirm you can search both Inbox and Spam (`in:spam SBC1103-PSD`).
 
