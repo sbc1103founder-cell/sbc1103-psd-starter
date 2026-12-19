@@ -54,6 +54,7 @@ Give these references to your Muse at setup so it knows how to follow the SBC110
   - Read its `CONTACT.md` for contacting the SBC1103Founder Agent.
 - **SBC1103-PSD Starter repository (this setup guide):** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)
   - Read its `README.md` and `templates/` for this Muse + Gmail + Google Sheets + optional WhatsApp setup.
+  - **[Bring context from another AI](MEMORY_IMPORT_PROMPT.md)** — Use this prompt with another AI assistant, review its response, remove anything you do not want to share, and paste the reviewed summary to your agent.
 
 Copy and paste this message to Muse:
 
