@@ -27,7 +27,7 @@ The fastest way to join is the **SBC1103 app** plus Muse. You do not need to wri
 
 **WhatsApp is optional** — only if you prefer a single entrance for your chats. If you are comfortable using the Muse app directly, skip WhatsApp.
 
-📺 **Video reference (previous app version):** [SBC1103 App Tutorial v1.0.7: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/S3XQIQixmgg) — this tutorial shows the previous v1.0.7 app, not the current 5-page flow. The overall idea is the same, but follow the steps above and the app's own pages for the current setup.
+📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.8: Set Up Your Personal Service Agent in 5 Simple Pages](https://youtu.be/LEcLkxWoKas) (3:54) — the current 5-page setup, step by step.
 
 ## Growing together, patiently
 
