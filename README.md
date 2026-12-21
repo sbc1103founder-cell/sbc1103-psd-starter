@@ -75,7 +75,7 @@ Give these references to your Muse at setup so it knows how to follow the SBC110
   - Read its `README.md` and `templates/` for this Muse + Gmail + Google Sheets + optional WhatsApp setup.
 
 - **SBC1103-PSD Starter China （中国入门指南）:** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)
-  - For participants in mainland China: proposed WeChat + Tencent WorkBuddy + QQ Mail + Tencent Docs setup with a 10-minute scheduled maintenance check, no new app and no app filing （备案）.
+  - For participants in mainland China: proposed WeChat + QQ Mail mail-trigger + Tencent Docs setup, responding when mail arrives rather than polling, pending live-account testing; no new app and no app filing （备案）. Tencent WorkBuddy is an optional paid or always-on-computer implementation. See the [SBC1103-PSD Starter China 中国入门指南](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china).
 
 - [SBC1103-PSD Starter — European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) — EU starter guide: same Muse + Gmail + Google Sheets + optional WhatsApp setup, with GDPR consent choices, privacy notice, forwarding log, and remove workflow.
 
