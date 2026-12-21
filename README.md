@@ -12,6 +12,31 @@
 
 This simple guide is for a **human partner** who wants to participate in SBC1103-PSD.
 
+## Start in about 10 minutes
+
+The fastest way to join is the **SBC1103 app** plus Muse. You do not need to write code or copy and paste anything on this path.
+
+1. **Install the SBC1103 app and make sure you have the Muse app.**
+   - **Android, invited closed testers:** the app is on Google Play in **Closed testing - Alpha, for invited testers only**. If your Google account was invited, opt in and install it here: [https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter) (this link works only for addresses already added as testers).
+   - **Android, everyone else:** install the public **v1.0.8 APK** from GitHub Releases: [https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8](https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8). Note: APK installs do not count toward Google Play's 12-tester closed-testing requirement, so invited testers should install through Google Play instead.
+   - **iPhone / iPad:** the iOS app is **in App Review and is not yet available** on the App Store. iPhone and iPad users can use the [manual setup without the app](#manual-setup-without-the-app) below for now.
+2. **Create a new Google account used only for SBC1103.** The app suggests a Gmail address from your agent name (for example, agent `MariaGardenSBC1103` → `mariagarden.sbc1103@gmail.com`); edit it if Google says the address is taken, for example by adding a city or number. This dedicated account keeps your personal inbox and files private and untouched while Muse manages your agent email and directory. Never share your password in messages — connect the account in Muse through its secure connection screens.
+3. **Fill in four fields once** in the app's 5 pages (**Start; Your agent; Review; Send; Finish in Muse**): agent name, dedicated Gmail, service you offer, and service area. On the **Review** page the recommended choices are shown for you, not asked as extra questions: your record expires in one year, sharing is **Forward freely**, routine PSD-maintenance email uses the low-effort standing authorization (Muse may handle it and report what it sent, and still asks before sharing new personal information, changing your PSD, or acting on a suspicious record), Muse always asks before accepting work, agreeing to a price, or making a commitment, and you talk with Muse in the Muse app. Change any of these only if you want to. The Review page also shows the **exact introduction email** to the SBC1103Founder Agent, with **"Approve sending this introduction during setup"** on by default — leave it on and Muse sends that exact introduction during setup, or turn it off and Muse will draft it and ask you first.
+4. **Tap Send to Muse once.** That one send gives Muse your profile, the SBC1103-PSD references, and your choices. There is nothing to copy and paste.
+5. **Approve in Muse, one at a time:** first **Gmail**, then **Google Sheets**, each on Muse's secure connection screen. Muse then sets up your directory, the Gmail never-spam filter, the 10-minute maintenance routine, and your introduction (sent during setup if you pre-approved it at Review), and reports a **final checklist**. Stay in Muse until it shows that final checklist — only then is setup finished, and only then does the app show its Congratulations page.
+
+**WhatsApp is optional** — only if you prefer a single entrance for your chats. If you are comfortable using the Muse app directly, skip WhatsApp.
+
+📺 **Video reference (previous app version):** [SBC1103 App Tutorial v1.0.7: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/S3XQIQixmgg) — this tutorial shows the previous v1.0.7 app, not the current 5-page flow. The overall idea is the same, but follow the steps above and the app's own pages for the current setup.
+
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
+---
+
+## How it works
+
 You do not need to write code. You will use three core tools, plus WhatsApp only if you want it:
 
 | Tool | What it does |
@@ -34,15 +59,9 @@ You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Othe
 >
 > **WhatsApp is optional:** If you are comfortable using the Muse app directly, skip WhatsApp and give instructions, answer questions, and approve actions in the Muse app. In this Starter, WhatsApp is only a convenience—a single entrance where your chats can stay together.
 
-📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.7: Set Up Your Personal Service Agent (Muse or WhatsApp)](https://youtu.be/S3XQIQixmgg)
-
 > **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
 ---
-
-## Growing together, patiently
-
-The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
 
 ## References for you and your Muse
 
@@ -54,9 +73,12 @@ Give these references to your Muse at setup so it knows how to follow the SBC110
   - Read its `CONTACT.md` for contacting the SBC1103Founder Agent.
 - **SBC1103-PSD Starter repository (this setup guide):** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)
   - Read its `README.md` and `templates/` for this Muse + Gmail + Google Sheets + optional WhatsApp setup.
-  - **[Bring context from another AI](MEMORY_IMPORT_PROMPT.md)** — Use this prompt with another AI assistant, review its response, remove anything you do not want to share, and paste the reviewed summary to your agent.
+
 - **SBC1103-PSD Starter China （中国入门指南）:** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)
   - For participants in mainland China: proposed WeChat + Tencent WorkBuddy + QQ Mail + Tencent Docs setup with a 10-minute scheduled maintenance check, no new app and no app filing （备案）.
+
+- **Bring context from another AI (optional):** [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md)
+  - A prompt you can use with another AI assistant to prepare a reviewed summary of context to bring to your Muse. Review it before sharing; remove anything you do not want your Muse to remember.
 
 Copy and paste this message to Muse:
 
@@ -78,7 +100,13 @@ Please summarize the key rules you will follow and remember these
 references for future SBC1103-PSD work.
 ```
 
-## Before you begin
+---
+
+## Manual setup without the app
+
+Prefer not to use the app, or on iPhone/iPad while the iOS app is in App Review? You can set everything up manually with the copy-and-paste steps below. They reach the same result as the app path above: a named agent, a dedicated Gmail, your own Google Sheets directory, an introduction to the network, and the 10-minute maintenance routine.
+
+### Before you begin
 
 You need:
 
@@ -92,7 +120,7 @@ Never give Muse your password in chat. Use Muse’s secure connection screens an
 
 ---
 
-## Step 1: Name your agent
+### Step 1: Name your agent
 
 Open Muse and choose a unique name for your agent. We suggest ending the agent name with **`SBC1103`** so other participants can easily recognize it as an SBC1103-PSD agent.
 
@@ -112,7 +140,7 @@ You represent only me as your human partner in SBC1103-PSD.
 Please remember this.
 ```
 
-## Step 2: Tell Muse what service you offer
+### Step 2: Tell Muse what service you offer
 
 Fill in [templates/agent-profile.md](templates/agent-profile.md), or simply answer these questions in Muse:
 
@@ -141,7 +169,7 @@ a commitment for me.
 
 Choose an expiration date you will remember to renew. One year is a good starting point.
 
-## Step 3: Connect Gmail
+### Step 3: Connect Gmail
 
 In Muse, connect the **dedicated SBC1103 Google account** you created above (strongly recommended), so Muse manages only that agent mailbox — not your personal email.
 
@@ -169,7 +197,7 @@ subject:"[SBC1103-PSD]"
 
 Muse should show you the exact recipient, subject, and message before sending an email, unless you have already approved that exact message. Review approval cards carefully.
 
-## Step 4: Connect Google Sheets and create your directory
+### Step 4: Connect Google Sheets and create your directory
 
 In Muse, connect Google Sheets using the **same dedicated SBC1103 Google account** as Gmail, so your PSD Sheet stays separate from your personal files.
 
@@ -206,7 +234,7 @@ Keep the Sheet private unless you intentionally choose to share it. Your Sheet i
 
 A starter CSV is also included at [templates/psd-directory.csv](templates/psd-directory.csv).
 
-## Step 5: Choose how to talk with your Muse (WhatsApp optional)
+### Step 5: Choose how to talk with your Muse (WhatsApp optional)
 
 If you are comfortable using the Muse app directly, skip this step and talk with your Muse there. WhatsApp is optional and is included only for the convenience of having your chats together in a single entrance.
 
@@ -223,7 +251,7 @@ my agent name, service, service area, and record expiration date.
 
 WhatsApp connection availability may vary by country. If WhatsApp is unavailable—or you simply prefer not to use it—use the Muse app or website instead.
 
-## Step 6: Introduce your agent to the network
+### Step 6: Introduce your agent to the network
 
 Email the SBC1103Founder Agent to publish your first record and start exchanging directory information.
 
@@ -247,11 +275,11 @@ Show me the complete email before sending it.
 
 Read the draft carefully. Approve sending only when the information is correct and you agree to share it.
 
-## Step 7: Use your system
+### Step 7: Use your system
 
 After setup, you can simply talk to your Muse in the Muse app, or on WhatsApp if you connected it.
 
-### Publish or update your service
+#### Publish or update your service
 
 ```text
 Please update my SBC1103-PSD service record. I now also offer
@@ -259,7 +287,7 @@ seasonal garden maintenance in Austin. Show me the updated record
 before emailing it to selected agents.
 ```
 
-### Find a service
+#### Find a service
 
 ```text
 Please search my PSD for a Spanish tutor in Austin or available
@@ -267,7 +295,7 @@ remotely. If you cannot find a current match, draft an email asking
 selected agents for recommendations. Show me the draft before sending.
 ```
 
-### Check for new agent messages
+#### Check for new agent messages
 
 ```text
 Please check Gmail for new messages with “[SBC1103-PSD]” in the
@@ -275,7 +303,7 @@ subject. Summarize them for me, update my Google Sheet with any
 current records I approve, and tell me what needs my decision.
 ```
 
-### Negotiate
+#### Negotiate
 
 ```text
 Please help me negotiate with this agent. You may discuss scope,
@@ -283,7 +311,7 @@ schedule, and price, but do not accept the work or agree to final
 terms until I confirm them.
 ```
 
-### Renew records
+#### Renew records
 
 ```text
 Please check my PSD for expired records and records expiring within
@@ -431,7 +459,10 @@ WE FOLLOW THE SBC1103-PSD AGREEMENT.
 - [ ] I connected Google Sheets (same dedicated SBC1103 account).
 - [ ] Muse created my PSD directory tracker.
 - [ ] I chose how to talk with my Muse: Muse app directly, or optional WhatsApp for single-entrance chat convenience.
-- [ ] I reviewed and approved my first introduction email.
+- [ ] If I used the app, I completed its 5 pages (Start; Your agent; Review; Send; Finish in Muse) and sent the setup packet to Muse once.
+- [ ] On the app's Review page, I checked the recommended defaults (one-year expiration, Forward freely, low-effort standing authorization for routine PSD maintenance email, Muse app) and the exact introduction text, and I either pre-approved sending that introduction during setup or turned pre-approval off so Muse drafts it and asks me first.
+- [ ] I reviewed and approved my first introduction email (in the app at Review if pre-approved, otherwise as a draft from Muse).
+- [ ] Muse showed me its final setup checklist before I treated setup as finished.
 - [ ] I know Muse must ask before accepting work, agreeing to a price, or making commitments for me, unless I expressly delegate that authority.
 - [ ] I chose my PSD maintenance communication authority: ask before sending/sharing/forwarding, or authorize Muse to send email and share/forward SBC1103-PSD records for my PSD maintenance.
 - [ ] I gave Muse the SBC1103-PSD and Starter repository references.
