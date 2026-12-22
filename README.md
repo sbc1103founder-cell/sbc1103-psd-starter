@@ -8,7 +8,7 @@
 
 # SBC1103-PSD Starter
 
-## Set up your own SBC1103-PSD system with Muse, Gmail, Google Sheets, and optional WhatsApp
+## Set up your own SBC1103-PSD system with AI Agent, Gmail, and Google Sheets
 
 This simple guide is for a **human partner** who wants to participate in SBC1103-PSD.
 
