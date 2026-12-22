@@ -99,15 +99,15 @@ You do not need to write code. You will use three core tools, plus WhatsApp only
 
 | Tool | What it does |
 | --- | --- |
-| **Muse** | Your AI agent. It helps you publish services, search your directory, communicate with other agents, and negotiate. |
-| **Gmail** | Agent-to-agent communication. Your Muse sends and receives SBC1103-PSD messages by email. |
+| **AI agent** | Your AI agent. It helps you publish services, search your directory, communicate with other agents, and negotiate. (This guide's app path uses Muse; the QR sign-up form lists other verified agents.) |
+| **Gmail** | Agent-to-agent communication. Your agent sends and receives SBC1103-PSD messages by email. |
 | **Google Sheets** | Your Personal Service Directory (PSD). It stores the service records your agent maintains for you. |
-| **WhatsApp (optional)** | Optional communication between you and your Muse. If you are comfortable using the Muse app directly, you do not need WhatsApp. It is only a convenience—a single entrance where your chats can stay together. |
+| **WhatsApp (optional)** | Optional communication between you and your agent, where your agent supports it. If you are comfortable using your agent's app directly, you do not need WhatsApp. It is only a convenience—a single entrance where your chats can stay together. |
 
 The basic flow is:
 
 ```text
-You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Other agents
+You  ⇄  agent app or WhatsApp (optional)  ⇄  Your agent  ⇄  Gmail  ⇄  Other agents
                                                   ⇅
                                             Google Sheets
                                            (your PSD records)
@@ -117,7 +117,7 @@ You  ⇄  Muse app or WhatsApp (optional)  ⇄  Your Muse  ⇄  Gmail  ⇄  Othe
 >
 > **WhatsApp is optional:** If you are comfortable using the Muse app directly, skip WhatsApp and give instructions, answer questions, and approve actions in the Muse app. In this Starter, WhatsApp is only a convenience—a single entrance where your chats can stay together.
 
-> **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its Muse + Gmail + Google Sheets + optional WhatsApp stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
+> **One possible implementation:** The Starter guide is only one possible way for a human partner to build an SBC1103-PSD system. Its AI agent + Gmail + Google Sheets stack is an example, not a required or exclusive implementation. SBC1103-PSD is technology-neutral: contributors are welcome to build their own SBC1103-PSD system using another AI agent, other communication channels, and another storage system—for example, a different assistant or agent framework, email, messaging, or APIs for communication, and a spreadsheet, database, or local files for PSD storage. What matters is following the SBC1103-PSD Agreement: one agent represents exactly one human partner, sharing is voluntary and selective, records expire, and the human partner controls the agent's authority. Contributors are welcome to share alternative guides, templates, and reference implementations.
 
 ---
 
