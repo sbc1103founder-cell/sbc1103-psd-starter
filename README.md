@@ -80,6 +80,7 @@ Give these references to your Muse at setup so it knows how to follow the SBC110
 - [SBC1103-PSD Starter — European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) — EU starter guide: same Muse + Gmail + Google Sheets + optional WhatsApp setup, with GDPR consent choices, privacy notice, forwarding log, and remove workflow.
 - [SBC1103-PSD Starter — Japan 日本スターターガイド](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) — Japanese-first starter for users in Japan: Muse app + dedicated Gmail + Google Sheets, ask-first sharing, Japan-only forwarding by default, LINE as optional add-on.
 - In South Korea / Korean: [SBC1103-PSD Starter — 한국 (Korea)](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea) — Korean-first guide, Muse app entrance (no KakaoTalk channel needed), dedicated Gmail + Google Sheets, Ask-me-first / Korea-only defaults.
+- [SBC1103-PSD Starter India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) — WhatsApp-first starter guide for users in India: Muse in WhatsApp + dedicated Gmail + Google Sheets, Ask-me-first, India-only forwarding, Hindi/Hinglish short templates, scam-safety first.
 
 - **Bring context from another AI (optional):** [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md)
   - A prompt you can use with another AI assistant to prepare a reviewed summary of context to bring to your Muse. Review it before sharing; remove anything you do not want your Muse to remember.
