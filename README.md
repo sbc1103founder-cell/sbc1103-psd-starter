@@ -14,7 +14,40 @@ This simple guide is for a **human partner** who wants to participate in SBC1103
 
 ## Country-specific starter guides
 
-[China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china) • [European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) • [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) • [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) • [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea)
+<details>
+<summary><b>North America</b></summary>
+
+United States — this guide
+
+</details>
+
+<details>
+<summary><b>Latin America</b></summary>
+
+Guides coming soon.
+
+</details>
+
+<details>
+<summary><b>Asia-Pacific</b></summary>
+
+[China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china) • [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) • [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) • [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea)
+
+</details>
+
+<details>
+<summary><b>Middle East</b></summary>
+
+Guides coming soon.
+
+</details>
+
+<details>
+<summary><b>Europe</b></summary>
+
+[European Union — all 27 member states](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) • United Kingdom • Switzerland • Norway • Iceland • Liechtenstein
+
+</details>
 
 ## Start in about 10 minutes
 
