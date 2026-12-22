@@ -14,11 +14,7 @@ This simple guide is for a **human partner** who wants to participate in SBC1103
 
 ## Country-specific starter guides
 
-- [China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)
-- [European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu)
-- [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india)
-- [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan)
-- [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea)
+[China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china) • [European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) • [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) • [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) • [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea)
 
 ## Start in about 10 minutes
 
