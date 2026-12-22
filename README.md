@@ -17,7 +17,7 @@ This simple guide is for a **human partner** who wants to participate in SBC1103
 <details>
 <summary><b>North America</b></summary>
 
-United States — this guide
+United States — this guide • [Canada](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-canada)
 
 </details>
 
