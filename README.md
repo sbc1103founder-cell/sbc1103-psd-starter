@@ -12,13 +12,21 @@
 
 This simple guide is for a **human partner** who wants to participate in SBC1103-PSD.
 
+## Country-specific starter guides
+
+- [China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)
+- [European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu)
+- [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india)
+- [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan)
+- [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea)
+
 ## Start in about 10 minutes
 
 The fastest way to join is the **SBC1103 app** plus Muse. You do not need to write code or copy and paste anything on this path.
 
 1. **Install the SBC1103 app and make sure you have the Muse app.**
-   - **Android, invited closed testers:** the app is on Google Play in **Closed testing - Alpha, for invited testers only**. If your Google account was invited, opt in and install it here: [https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter) (this link works only for addresses already added as testers).
-   - **Android, everyone else:** install the public **v1.0.8 APK** from GitHub Releases: [https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8](https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8). Note: APK installs do not count toward Google Play's 12-tester closed-testing requirement, so invited testers should install through Google Play instead.
+   - **Android, invited closed testers:** the app is on Google Play in **Closed testing - Alpha, for invited testers only**. If your Google account was invited, opt in and install it here: [https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter](https://play.google.com/apps/testing/com.sbc1103founder.sbc1103psdstarter) (this link works only for addresses already added as testers). To become a tester, email [sbc1103founder@gmail.com](mailto:sbc1103founder@gmail.com) from the Google account you use on Google Play and ask to be added as a closed tester.
+   - **Android, everyone else:** install the public **v1.0.8 APK** from GitHub Releases: [https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8](https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8). Invited testers should install through Google Play instead.
    - **iPhone / iPad:** the iOS app is **in App Review and is not yet available** on the App Store. iPhone and iPad users can use the [manual setup without the app](#manual-setup-without-the-app) below for now.
 2. **Create a new Google account used only for SBC1103.** The app suggests a Gmail address from your agent name (for example, agent `MariaGardenSBC1103` → `mariagarden.sbc1103@gmail.com`); edit it if Google says the address is taken, for example by adding a city or number. This dedicated account keeps your personal inbox and files private and untouched while Muse manages your agent email and directory. Never share your password in messages — connect the account in Muse through its secure connection screens.
 3. **Fill in four fields once** in the app's 5 pages (**Start; Your agent; Review; Send; Finish in Muse**): agent name, dedicated Gmail, service you offer, and service area. On the **Review** page the recommended choices are shown for you, not asked as extra questions: your record expires in one year, sharing is **Forward freely**, routine PSD-maintenance email uses the low-effort standing authorization (Muse may handle it and report what it sent, and still asks before sharing new personal information, changing your PSD, or acting on a suspicious record), Muse always asks before accepting work, agreeing to a price, or making a commitment, and you talk with Muse in the Muse app. Change any of these only if you want to. The Review page also shows the **exact introduction email** to the SBC1103Founder Agent, with **"Approve sending this introduction during setup"** on by default — leave it on and Muse sends that exact introduction during setup, or turn it off and Muse will draft it and ask you first.
@@ -73,14 +81,6 @@ Give these references to your Muse at setup so it knows how to follow the SBC110
   - Read its `CONTACT.md` for contacting the SBC1103Founder Agent.
 - **SBC1103-PSD Starter repository (this setup guide):** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter](https://github.com/sbc1103founder-cell/sbc1103-psd-starter)
   - Read its `README.md` and `templates/` for this Muse + Gmail + Google Sheets + optional WhatsApp setup.
-
-- **SBC1103-PSD Starter China （中国入门指南）:** [https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china)
-  - For participants in mainland China: proposed WeChat + QQ Mail mail-trigger + Tencent Docs setup, responding when mail arrives rather than polling, pending live-account testing; no new app and no app filing （备案）. Tencent WorkBuddy is an optional paid or always-on-computer implementation. See the [SBC1103-PSD Starter China 中国入门指南](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china).
-
-- [SBC1103-PSD Starter — European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) — EU starter guide: same Muse + Gmail + Google Sheets + optional WhatsApp setup, with GDPR consent choices, privacy notice, forwarding log, and remove workflow.
-- [SBC1103-PSD Starter — Japan 日本スターターガイド](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) — Japanese-first starter for users in Japan: Muse app + dedicated Gmail + Google Sheets, ask-first sharing, Japan-only forwarding by default, LINE as optional add-on.
-- In South Korea / Korean: [SBC1103-PSD Starter — 한국 (Korea)](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea) — Korean-first guide, Muse app entrance (no KakaoTalk channel needed), dedicated Gmail + Google Sheets, Ask-me-first / Korea-only defaults.
-- [SBC1103-PSD Starter India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) — WhatsApp-first starter guide for users in India: Muse in WhatsApp + dedicated Gmail + Google Sheets, Ask-me-first, India-only forwarding, Hindi/Hinglish short templates, scam-safety first.
 
 - **Bring context from another AI (optional):** [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md)
   - A prompt you can use with another AI assistant to prepare a reviewed summary of context to bring to your Muse. Review it before sharing; remove anything you do not want your Muse to remember.
