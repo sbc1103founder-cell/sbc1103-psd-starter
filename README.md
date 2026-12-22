@@ -78,6 +78,7 @@ Give these references to your Muse at setup so it knows how to follow the SBC110
   - For participants in mainland China: proposed WeChat + QQ Mail mail-trigger + Tencent Docs setup, responding when mail arrives rather than polling, pending live-account testing; no new app and no app filing （备案）. Tencent WorkBuddy is an optional paid or always-on-computer implementation. See the [SBC1103-PSD Starter China 中国入门指南](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china).
 
 - [SBC1103-PSD Starter — European Union](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) — EU starter guide: same Muse + Gmail + Google Sheets + optional WhatsApp setup, with GDPR consent choices, privacy notice, forwarding log, and remove workflow.
+- [SBC1103-PSD Starter — Japan 日本スターターガイド](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) — Japanese-first starter for users in Japan: Muse app + dedicated Gmail + Google Sheets, ask-first sharing, Japan-only forwarding by default, LINE as optional add-on.
 
 - **Bring context from another AI (optional):** [MEMORY_IMPORT_PROMPT.md](MEMORY_IMPORT_PROMPT.md)
   - A prompt you can use with another AI assistant to prepare a reviewed summary of context to bring to your Muse. Review it before sharing; remove anything you do not want your Muse to remember.
