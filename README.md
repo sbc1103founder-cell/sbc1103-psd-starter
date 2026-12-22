@@ -38,7 +38,7 @@ United States — this guide • [Canada](https://github.com/sbc1103founder-cell
 <details>
 <summary><b>Middle East</b></summary>
 
-[Israel ישראל](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-israel) • Gulf states — guides coming soon.
+[Israel ישראל](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-israel) • [Saudi Arabia السعودية](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/SAUDI-ARABIA.md) • [UAE الإمارات](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/UAE.md) • [Qatar قطر](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/QATAR.md) • [Kuwait الكويت](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/KUWAIT.md) • [Oman عُمان](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/OMAN.md) • [Bahrain البحرين](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-gulf/blob/main/BAHRAIN.md)
 
 </details>
 
