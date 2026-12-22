@@ -17,14 +17,14 @@ This simple guide is for a **human partner** who wants to participate in SBC1103
 <details>
 <summary><b>North America</b></summary>
 
-United States — this guide • [Canada](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-canada)
+United States — this guide • [Canada](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-canada) • [Mexico México](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-mexico)
 
 </details>
 
 <details>
 <summary><b>Latin America</b></summary>
 
-[Brazil Brasil](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-brazil) • [Mexico México](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-mexico)
+[Brazil Brasil](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-brazil)
 
 </details>
 
