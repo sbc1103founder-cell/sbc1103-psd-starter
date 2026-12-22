@@ -30,6 +30,15 @@ button.secondary{background:#e6f4f3;color:#12355b;border:1px solid #0e7c7b}
 <p class="help"><a id="guideLink" href="#" target="_blank" rel="noopener">Open your regional starter guide</a></p>
 </div>
 <div class="card">
+<label for="aiAgent">Which AI agent will you use?</label>
+<select id="aiAgent">
+<option value="Muse">Muse</option>
+<option value="ChatGPT">ChatGPT</option>
+<option value="Gemini">Gemini</option>
+<option value="WorkBuddy">WorkBuddy</option>
+<option value="Other">Other</option>
+</select>
+<input id="aiAgentOther" placeholder="Name of your AI agent" autocomplete="off" hidden>
 <label for="agentName">Your agent name (end with SBC1103)</label>
 <input id="agentName" placeholder="e.g. MariaGardenSBC1103" autocomplete="off">
 <label for="gmail">Dedicated SBC1103 Gmail</label>
@@ -102,6 +111,7 @@ function applyDefaults(){
   fillLanguages();
 }
 countrySel.addEventListener('change', applyDefaults);
+$('aiAgent').addEventListener('change', () => { $('aiAgentOther').hidden = $('aiAgent').value !== 'Other'; });
 $('agentName').addEventListener('input', () => {
   const name = $('agentName').value.trim().toLowerCase().replace(/[^a-z0-9]/g,'');
   if (name && (!$('gmail').value || $('gmail').dataset.auto === '1')) { $('gmail').value = name + '@gmail.com'; $('gmail').dataset.auto = '1'; }
@@ -121,7 +131,7 @@ function buildPrompt(){
   const agent = $('agentName').value.trim(), gmail = $('gmail').value.trim();
   const service = $('service').value.trim(), area = $('area').value.trim(), expiry = $('expiry').value;
   return [
-'Please set up my SBC1103-PSD system. Reply to me in ' + (lang ? lang.label : langSel.value) + ' (' + langSel.value + '). My country/region is ' + c.name + '.',
+(() => { const ai = $('aiAgent').value === 'Other' ? ($('aiAgentOther').value.trim() || 'my AI agent') : $('aiAgent').value; return 'Hello ' + ai + ', please set up my SBC1103-PSD system as my AI agent. Reply to me in '; })() + (lang ? lang.label : langSel.value) + ' (' + langSel.value + '). My country/region is ' + c.name + '.',
 '',
 'First read and follow: the SBC1103-PSD Agreement at https://github.com/sbc1103founder-cell/sbc1103-psd and my regional starter guide at ' + c.guideUrl + ' . If anything conflicts, the Agreement controls, and my instructions below control what you may share, send, accept, or commit.',
 '',
@@ -140,7 +150,7 @@ function buildPrompt(){
 'Before updating, renewing, removing, or replacing an existing record, confirm the change through the original Contact Method already stored in that record; silence is not confirmation. Withdrawal/removal requests from the record owner must not be blocked by that confirmation step.',
 'Include a privacy notice and an AI-disclosure line in my record and agent messages, keep a forwarding log, and never put passwords, payment credentials, government ID numbers, or other sensitive information in SBC1103-PSD messages. Payments are negotiate-only: never ask for or share OTPs, PINs, or card details, and never hold funds.',
 '',
-'Setup steps, asking my approval one step at a time:',
+'Setup steps, asking my approval one step at a time. Use your own connected tools/connectors for email, spreadsheets, and scheduling where available; if a tool is not available to you, tell me exactly what to connect or do manually instead of pretending it is done:',
 '1. Connect my dedicated SBC1103 Gmail (' + gmail + ') securely. Never ask for my password in a message. Create a Gmail filter: Has the words: SBC1103-PSD; Never send it to Spam; Apply label "SBC1103-PSD"; Always mark it as important; also apply to matching conversations. Check Spam for SBC1103-PSD mail and mark any as Not spam.',
 '2. Connect Google Sheets and create my PSD directory tracker with my own record above.',
 '3. Send the introduction email below to sbc1103founder@gmail.com. By sending you this setup prompt I approve sending that exact email during setup.',
