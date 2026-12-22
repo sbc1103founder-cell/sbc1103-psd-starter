@@ -24,7 +24,7 @@ United States — this guide
 <details>
 <summary><b>Latin America</b></summary>
 
-Guides coming soon.
+[Brazil Brasil](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-brazil)
 
 </details>
 
