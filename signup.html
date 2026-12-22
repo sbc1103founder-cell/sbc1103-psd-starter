@@ -105,7 +105,7 @@ function fillLanguages(){
   langSel.innerHTML = '';
   const ordered = [...c.languages, ...allLanguages().filter(l => !c.languages.some(cl => cl.code === l.code))];
   for (const l of ordered){ const o=document.createElement('option'); o.value=l.code; o.textContent=l.label; langSel.appendChild(o); }
-  langSel.value = ordered.some(l=>l.code===prev) ? prev : c.languages[0].code;
+  langSel.value = c.languages[0].code;
 }
 function applyDefaults(){
   const c = country();
