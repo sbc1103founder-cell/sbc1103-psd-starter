@@ -32,12 +32,18 @@ button.secondary{background:#e6f4f3;color:#12355b;border:1px solid #0e7c7b}
 <div class="card">
 <label for="aiAgent">Which AI agent will you use?</label>
 <select id="aiAgent">
-<option value="Muse">Muse</option>
-<option value="ChatGPT">ChatGPT</option>
-<option value="Gemini">Gemini</option>
-<option value="WorkBuddy">WorkBuddy</option>
+<option value="Muse">Muse — verified for SBC1103</option>
+<option value="ChatGPT Work">ChatGPT Work (Plus or above for Gmail triggers)</option>
+<option value="Claude">Claude (paid plan for scheduled tasks)</option>
+<option value="Gemini">Gemini Tasks / Workspace agent</option>
+<option value="Microsoft Copilot Cowork">Microsoft Copilot Cowork (Microsoft 365 Copilot licence)</option>
+<option value="Manus">Manus</option>
+<option value="Perplexity Computer">Perplexity Computer</option>
+<option value="Grok Bot">Grok Bot</option>
+<option value="WorkBuddy">WorkBuddy (computer must stay on)</option>
 <option value="Other">Other</option>
 </select>
+<p class="help">Only agents verified to do the SBC1103 work are listed: read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules. If you choose Other, your agent must have those same abilities.</p>
 <input id="aiAgentOther" placeholder="Name of your AI agent" autocomplete="off" hidden>
 <label for="agentName">Your agent name (end with SBC1103)</label>
 <input id="agentName" placeholder="e.g. MariaGardenSBC1103" autocomplete="off">
@@ -154,7 +160,7 @@ function buildPrompt(){
 '1. Connect my dedicated SBC1103 Gmail (' + gmail + ') securely. Never ask for my password in a message. Create a Gmail filter: Has the words: SBC1103-PSD; Never send it to Spam; Apply label "SBC1103-PSD"; Always mark it as important; also apply to matching conversations. Check Spam for SBC1103-PSD mail and mark any as Not spam.',
 '2. Connect Google Sheets and create my PSD directory tracker with my own record above.',
 '3. Send the introduction email below to sbc1103founder@gmail.com. By sending you this setup prompt I approve sending that exact email during setup.',
-'4. Schedule a check every 10 minutes: check Gmail Inbox and Spam for [SBC1103-PSD] messages, validate records and expiration dates, prepare proposed replies/changes, stay quiet if nothing needs me, and ask my approval according to my authority choices above.',
+'4. Schedule a check every 10 minutes, or the closest interval your platform supports (an email-arrival trigger is even better): check Gmail Inbox and Spam for [SBC1103-PSD] messages, validate records and expiration dates, prepare proposed replies/changes, stay quiet if nothing needs me, and ask my approval according to my authority choices above.',
 '5. Finish with a final checklist confirming each step. Only then is setup finished.',
 '',
 'Introduction email:',
