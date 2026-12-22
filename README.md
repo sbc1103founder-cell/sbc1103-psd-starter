@@ -24,7 +24,7 @@ United States — this guide • [Canada](https://github.com/sbc1103founder-cell
 <details>
 <summary><b>Latin America</b></summary>
 
-[Brazil Brasil](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-brazil)
+[Brazil Brasil](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-brazil) • [Mexico México](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-mexico)
 
 </details>
 
