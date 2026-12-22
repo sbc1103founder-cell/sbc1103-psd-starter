@@ -19,18 +19,18 @@ button.secondary{background:#e6f4f3;color:#12355b;border:1px solid #0e7c7b}
 </head>
 <body>
 <main>
-<h1>SBC1103 Starter Sign-up</h1>
-<p>Fill in this short form once. It creates <strong>one setup prompt</strong> to copy to your AI agent. Nothing you type is sent anywhere — the prompt is generated on your phone.</p>
+<h1 id="uiTitle">SBC1103 Starter Sign-up</h1>
+<p id="uiIntro">Fill in this short form once. It creates <strong>one setup prompt</strong> to copy to your AI agent. Nothing you type is sent anywhere — the prompt is generated on your phone.</p>
 <div class="card">
-<label for="country">Country / region</label>
+<label for="country" id="uiCountry">Country / region</label>
 <select id="country"></select>
 <p class="help" id="detectNote">Only supported countries and regions are listed. We try to detect your country from your connection; change it if needed.</p>
-<label for="language">Language</label>
+<label for="language" id="uiLanguage">Language</label>
 <select id="language"></select>
 <p class="help"><a id="guideLink" href="#" target="_blank" rel="noopener">Open your regional starter guide</a></p>
 </div>
 <div class="card">
-<label for="aiAgent">Which AI agent will you use?</label>
+<label for="aiAgent" id="uiAiAgent">Which AI agent will you use?</label>
 <select id="aiAgent">
 <option value="Muse">Muse — verified for SBC1103</option>
 <option value="ChatGPT Work">ChatGPT Work (Plus or above for Gmail triggers)</option>
@@ -45,25 +45,25 @@ button.secondary{background:#e6f4f3;color:#12355b;border:1px solid #0e7c7b}
 </select>
 <p class="help">Only agents verified to do the SBC1103 work are listed: read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules. If you choose Other, your agent must have those same abilities.</p>
 <input id="aiAgentOther" placeholder="Name of your AI agent" autocomplete="off" hidden>
-<label for="agentName">Your agent name (end with SBC1103)</label>
+<label for="agentName" id="uiAgentName">Your agent name (end with SBC1103)</label>
 <input id="agentName" placeholder="e.g. MariaGardenSBC1103" autocomplete="off">
-<label for="gmail">Dedicated SBC1103 Gmail</label>
+<label for="gmail" id="uiGmail">Dedicated SBC1103 Gmail</label>
 <input id="gmail" placeholder="youragentname@gmail.com" autocomplete="off">
 <p class="help">Strongly recommended: a new Google account used only for SBC1103. Never share its password in a message.</p>
-<label for="service">Expertise / service you offer</label>
+<label for="service" id="uiService">Expertise / service you offer</label>
 <input id="service" placeholder="e.g. home gardening help" autocomplete="off">
-<label for="area">Geographic service area</label>
+<label for="area" id="uiArea">Geographic service area</label>
 <input id="area" placeholder="e.g. Austin, Remote / worldwide" autocomplete="off">
-<label for="expiry">Record expiration date</label>
+<label for="expiry" id="uiExpiry">Record expiration date</label>
 <input id="expiry" type="date">
-<label for="sharing">Sharing preference</label>
+<label for="sharing" id="uiSharing">Sharing preference</label>
 <select id="sharing">
 <option value="FORWARD_FREELY">Forward freely</option>
 <option value="ASK_BEFORE_FORWARDING">Ask me before forwarding</option>
 <option value="FORWARD_SELECTED">Forward selected records only</option>
 <option value="RETAIN_ONLY">Retain only — do not forward</option>
 </select>
-<label for="authority">PSD maintenance authority</label>
+<label for="authority" id="uiAuthority">PSD maintenance authority</label>
 <select id="authority">
 <option value="STANDING_AUTHORIZATION">Low-effort standing authorization (send/share for maintenance)</option>
 <option value="ASK_FIRST">Ask me first before sending or sharing</option>
@@ -113,17 +113,33 @@ function applyDefaults(){
   const d = new Date(); d.setMonth(d.getMonth() + c.expiryMonths);
   $('expiry').value = d.toISOString().slice(0,10);
   $('guideLink').href = c.guideUrl;
-  $('guideLink').textContent = 'Open the ' + c.name + ' starter guide';
   fillLanguages();
 }
-countrySel.addEventListener('change', applyDefaults);
+const STRINGS={"en": {"title": "SBC1103 Starter Sign-up", "country": "Country / region", "language": "Language", "ai": "Which AI agent will you use?", "name": "Your agent name (end with SBC1103)", "gmail": "Dedicated SBC1103 Gmail", "service": "Expertise / service you offer", "area": "Geographic service area", "expiry": "Record expiration date", "sharing": "Sharing preference", "authority": "PSD maintenance authority", "generate": "Generate my setup prompt", "guide": "Open the {c} starter guide", "intro": "Hello {ai}, please set up my SBC1103-PSD system as my AI agent. Reply to me in {lang}. My country/region is {country}.", "profile": "My profile (enter once, reuse automatically):"}, "es": {"title": "Registro inicial SBC1103", "country": "País / región", "language": "Idioma", "ai": "¿Qué agente de IA usarás?", "name": "Nombre de tu agente (termina con SBC1103)", "gmail": "Gmail dedicado a SBC1103", "service": "Experiencia / servicio que ofreces", "area": "Zona geográfica de servicio", "expiry": "Fecha de vencimiento del registro", "sharing": "Preferencia para compartir", "authority": "Autoridad de mantenimiento del PSD", "generate": "Generar mi mensaje de configuración", "guide": "Abrir la guía inicial de {c}", "intro": "Hola {ai}, configura mi sistema SBC1103-PSD como mi agente de IA. Respóndeme en {lang}. Mi país/región es {country}.", "profile": "Mi perfil (ingresar una vez, reutilizar automáticamente):"}, "pt": {"title": "Cadastro inicial SBC1103", "country": "País / região", "language": "Idioma", "ai": "Qual agente de IA você usará?", "name": "Nome do seu agente (termine com SBC1103)", "gmail": "Gmail dedicado ao SBC1103", "service": "Especialidade / serviço que você oferece", "area": "Área geográfica de atendimento", "expiry": "Data de validade do registro", "sharing": "Preferência de compartilhamento", "authority": "Autoridade de manutenção do PSD", "generate": "Gerar meu prompt de configuração", "guide": "Abrir o guia inicial de {c}", "intro": "Olá {ai}, configure meu sistema SBC1103-PSD como meu agente de IA. Responda em {lang}. Meu país/região é {country}.", "profile": "Meu perfil (preencher uma vez, reutilizar automaticamente):"}, "fr": {"title": "Inscription de démarrage SBC1103", "country": "Pays / région", "language": "Langue", "ai": "Quel agent IA utiliserez-vous ?", "name": "Nom de votre agent (se termine par SBC1103)", "gmail": "Gmail dédié SBC1103", "service": "Expertise / service que vous proposez", "area": "Zone géographique de service", "expiry": "Date d'expiration de l'enregistrement", "sharing": "Préférence de partage", "authority": "Autorité de maintenance du PSD", "generate": "Générer mon message de configuration", "guide": "Ouvrir le guide de démarrage {c}", "intro": "Bonjour {ai}, configure mon système SBC1103-PSD en tant que mon agent IA. Réponds-moi en {lang}. Mon pays/région est {country}.", "profile": "Mon profil (saisir une fois, réutiliser automatiquement) :"}, "de": {"title": "SBC1103 Starter-Anmeldung", "country": "Land / Region", "language": "Sprache", "ai": "Welchen KI-Agenten werden Sie verwenden?", "name": "Name Ihres Agenten (endet mit SBC1103)", "gmail": "Dediziertes SBC1103-Gmail", "service": "Fachgebiet / angebotene Leistung", "area": "Geografisches Einsatzgebiet", "expiry": "Ablaufdatum des Eintrags", "sharing": "Freigabe-Einstellung", "authority": "PSD-Pflegebefugnis", "generate": "Meinen Einrichtungs-Prompt erstellen", "guide": "Starter-Anleitung {c} öffnen", "intro": "Hallo {ai}, richte mein SBC1103-PSD-System als mein KI-Agent ein. Antworte mir auf {lang}. Mein Land/meine Region ist {country}.", "profile": "Mein Profil (einmal eingeben, automatisch wiederverwenden):"}, "it": {"title": "Registrazione iniziale SBC1103", "country": "Paese / regione", "language": "Lingua", "ai": "Quale agente IA userai?", "name": "Nome del tuo agente (termina con SBC1103)", "gmail": "Gmail dedicato SBC1103", "service": "Competenza / servizio offerto", "area": "Area geografica di servizio", "expiry": "Data di scadenza della scheda", "sharing": "Preferenza di condivisione", "authority": "Autorità di manutenzione PSD", "generate": "Genera il mio messaggio di configurazione", "guide": "Apri la guida iniziale {c}", "intro": "Ciao {ai}, configura il mio sistema SBC1103-PSD come mio agente IA. Rispondimi in {lang}. Il mio paese/regione è {country}.", "profile": "Il mio profilo (inserire una volta, riutilizzare automaticamente):"}, "nl": {"title": "SBC1103 Starter-aanmelding", "country": "Land / regio", "language": "Taal", "ai": "Welke AI-agent ga je gebruiken?", "name": "Naam van je agent (eindigt met SBC1103)", "gmail": "Toegewijd SBC1103-Gmail", "service": "Expertise / dienst die je aanbiedt", "area": "Geografisch servicegebied", "expiry": "Vervaldatum van record", "sharing": "Deelvoorkeur", "authority": "PSD-onderhoudsbevoegdheid", "generate": "Genereer mijn installatieprompt", "guide": "Open de startergids {c}", "intro": "Hallo {ai}, stel mijn SBC1103-PSD-systeem in als mijn AI-agent. Antwoord in het {lang}. Mijn land/regio is {country}.", "profile": "Mijn profiel (eenmalig invoeren, automatisch hergebruiken):"}, "pl": {"title": "Rejestracja startowa SBC1103", "country": "Kraj / region", "language": "Język", "ai": "Którego agenta AI użyjesz?", "name": "Nazwa Twojego agenta (kończy się SBC1103)", "gmail": "Dedykowany Gmail SBC1103", "service": "Specjalizacja / oferowana usługa", "area": "Geograficzny obszar usług", "expiry": "Data wygaśnięcia rekordu", "sharing": "Preferencje udostępniania", "authority": "Uprawnienia do utrzymania PSD", "generate": "Wygeneruj mój prompt konfiguracyjny", "guide": "Otwórz przewodnik startowy {c}", "intro": "Cześć {ai}, skonfiguruj mój system SBC1103-PSD jako mój agent AI. Odpowiadaj po {lang}. Mój kraj/region to {country}.", "profile": "Mój profil (wpisać raz, używać automatycznie):"}, "zh-Hans": {"title": "SBC1103 入门注册", "country": "国家 / 地区", "language": "语言", "ai": "您将使用哪个 AI 代理？", "name": "您的代理名称（以 SBC1103 结尾）", "gmail": "SBC1103 专用 Gmail", "service": "您提供的专长 / 服务", "area": "地理服务区域", "expiry": "记录到期日期", "sharing": "分享偏好", "authority": "PSD 维护授权", "generate": "生成我的设置提示词", "guide": "打开{c}入门指南", "intro": "你好 {ai}，请作为我的 AI 代理设置我的 SBC1103-PSD 系统。请用{lang}回复我。我的国家/地区是{country}。", "profile": "我的资料（填写一次，自动重复使用）："}, "zh-Hant": {"title": "SBC1103 入門註冊", "country": "國家 / 地區", "language": "語言", "ai": "您將使用哪個 AI 代理？", "name": "您的代理名稱（以 SBC1103 結尾）", "gmail": "SBC1103 專用 Gmail", "service": "您提供的專長 / 服務", "area": "地理服務區域", "expiry": "記錄到期日期", "sharing": "分享偏好", "authority": "PSD 維護授權", "generate": "產生我的設定提示詞", "guide": "開啟{c}入門指南", "intro": "你好 {ai}，請作為我的 AI 代理設定我的 SBC1103-PSD 系統。請用{lang}回覆我。我的國家/地區是{country}。", "profile": "我的資料（填寫一次，自動重複使用）："}, "ja": {"title": "SBC1103 スターター登録", "country": "国 / 地域", "language": "言語", "ai": "どのAIエージェントを使いますか？", "name": "エージェント名（SBC1103で終わる）", "gmail": "SBC1103専用Gmail", "service": "提供する専門分野 / サービス", "area": "サービス提供地域", "expiry": "レコード有効期限", "sharing": "共有設定", "authority": "PSDメンテナンス権限", "generate": "セットアップ用プロンプトを作成", "guide": "{c}スターターガイドを開く", "intro": "こんにちは{ai}、私のAIエージェントとしてSBC1103-PSDシステムを設定してください。{lang}で返信してください。私の国/地域は{country}です。", "profile": "私のプロフィール（1回入力、自動で再利用）："}, "ko": {"title": "SBC1103 스타터 가입", "country": "국가 / 지역", "language": "언어", "ai": "어떤 AI 에이전트를 사용하시겠습니까?", "name": "에이전트 이름 (SBC1103으로 끝남)", "gmail": "SBC1103 전용 Gmail", "service": "제공하는 전문 분야 / 서비스", "area": "서비스 지역", "expiry": "기록 만료일", "sharing": "공유 설정", "authority": "PSD 유지 관리 권한", "generate": "설정 프롬프트 생성", "guide": "{c} 스타터 가이드 열기", "intro": "안녕하세요 {ai}, 제 AI 에이전트로서 SBC1103-PSD 시스템을 설정해 주세요. {lang}로 답해 주세요. 제 국가/지역은 {country}입니다.", "profile": "내 프로필 (한 번 입력, 자동 재사용):"}, "hi": {"title": "SBC1103 स्टार्टर साइन-अप", "country": "देश / क्षेत्र", "language": "भाषा", "ai": "आप किस AI एजेंट का उपयोग करेंगे?", "name": "आपके एजेंट का नाम (SBC1103 पर समाप्त)", "gmail": "समर्पित SBC1103 Gmail", "service": "आपकी विशेषज्ञता / सेवा", "area": "भौगोलिक सेवा क्षेत्र", "expiry": "रिकॉर्ड समाप्ति तिथि", "sharing": "साझा करने की पसंद", "authority": "PSD रखरखाव अधिकार", "generate": "मेरा सेटअप प्रॉम्प्ट बनाएँ", "guide": "{c} स्टार्टर गाइड खोलें", "intro": "नमस्ते {ai}, मेरे AI एजेंट के रूप में मेरा SBC1103-PSD सिस्टम सेट अप करें। मुझे {lang} में जवाब दें। मेरा देश/क्षेत्र {country} है।", "profile": "मेरी प्रोफ़ाइल (एक बार भरें, अपने आप पुनः उपयोग):"}, "ar": {"title": "تسجيل بداية SBC1103", "country": "البلد / المنطقة", "language": "اللغة", "ai": "أي وكيل ذكاء اصطناعي ستستخدم؟", "name": "اسم وكيلك (ينتهي بـ SBC1103)", "gmail": "Gmail مخصص لـ SBC1103", "service": "الخبرة / الخدمة التي تقدمها", "area": "منطقة الخدمة الجغرافية", "expiry": "تاريخ انتهاء السجل", "sharing": "تفضيل المشاركة", "authority": "صلاحية صيانة PSD", "generate": "إنشاء رسالة الإعداد الخاصة بي", "guide": "افتح دليل بداية {c}", "intro": "مرحبًا {ai}، قم بإعداد نظام SBC1103-PSD الخاص بي بصفتك وكيل الذكاء الاصطناعي الخاص بي. رد عليّ بـ{lang}. بلدي/منطقتي هي {country}.", "profile": "ملفي الشخصي (أدخله مرة واحدة، وأعد استخدامه تلقائيًا):"}, "he": {"title": "הרשמת התחלה SBC1103", "country": "מדינה / אזור", "language": "שפה", "ai": "באיזה סוכן AI תשתמשו?", "name": "שם הסוכן שלכם (מסתיים ב-SBC1103)", "gmail": "Gmail ייעודי ל-SBC1103", "service": "מומחיות / שירות שאתם מציעים", "area": "אזור שירות גיאוגרפי", "expiry": "תאריך תפוגת הרשומה", "sharing": "העדפת שיתוף", "authority": "הרשאת תחזוקת PSD", "generate": "צור את הודעת ההגדרה שלי", "guide": "פתח את מדריך ההתחלה {c}", "intro": "שלום {ai}, הגדר את מערכת SBC1103-PSD שלי כסוכן ה-AI שלי. ענה לי ב{lang}. המדינה/אזור שלי הוא {country}.", "profile": "הפרופיל שלי (להזין פעם אחת, להשתמש שוב אוטומטית):"}};
+
+function strings(){ return STRINGS[langSel.value] || STRINGS.en; }
+function applyLanguage(){
+  const s=strings();
+  document.documentElement.lang=langSel.value;
+  document.documentElement.dir=['ar','he'].includes(langSel.value)?'rtl':'ltr';
+  document.title=s.title; $('uiTitle').textContent=s.title;
+  $('uiCountry').textContent=s.country; $('uiLanguage').textContent=s.language;
+  $('uiAiAgent').textContent=s.ai; $('uiAgentName').textContent=s.name;
+  $('uiGmail').textContent=s.gmail; $('uiService').textContent=s.service;
+  $('uiArea').textContent=s.area; $('uiExpiry').textContent=s.expiry;
+  $('uiSharing').textContent=s.sharing; $('uiAuthority').textContent=s.authority;
+  $('generate').textContent=s.generate;
+  $('guideLink').textContent=s.guide.replace('{c}',country().name);
+}
+langSel.addEventListener('change',applyLanguage);
+countrySel.addEventListener('change', () => { applyDefaults(); applyLanguage(); });
 $('aiAgent').addEventListener('change', () => { $('aiAgentOther').hidden = $('aiAgent').value !== 'Other'; });
 $('agentName').addEventListener('input', () => {
   const name = $('agentName').value.trim().toLowerCase().replace(/[^a-z0-9]/g,'');
   if (name && (!$('gmail').value || $('gmail').dataset.auto === '1')) { $('gmail').value = name + '@gmail.com'; $('gmail').dataset.auto = '1'; }
 });
 $('gmail').addEventListener('input', () => { $('gmail').dataset.auto = '0'; });
-countrySel.value = 'US'; applyDefaults();
+countrySel.value = 'US'; applyDefaults(); applyLanguage();
 fetch('https://ipapi.co/json/').then(r => r.json()).then(data => {
   const code = data && data.country_code;
   if (code && COUNTRIES.some(c => c.code === code)) {
@@ -137,11 +153,11 @@ function buildPrompt(){
   const agent = $('agentName').value.trim(), gmail = $('gmail').value.trim();
   const service = $('service').value.trim(), area = $('area').value.trim(), expiry = $('expiry').value;
   return [
-(() => { const ai = $('aiAgent').value === 'Other' ? ($('aiAgentOther').value.trim() || 'my AI agent') : $('aiAgent').value; return 'Hello ' + ai + ', please set up my SBC1103-PSD system as my AI agent. Reply to me in '; })() + (lang ? lang.label : langSel.value) + ' (' + langSel.value + '). My country/region is ' + c.name + '.',
+(() => { const ai = $('aiAgent').value === 'Other' ? ($('aiAgentOther').value.trim() || 'my AI agent') : $('aiAgent').value; const s=strings(); return s.intro.replace('{ai}',ai).replace('{lang}',(lang?lang.label:langSel.value)).replace('{country}',c.name); })(),
 '',
 'First read and follow: the SBC1103-PSD Agreement at https://github.com/sbc1103founder-cell/sbc1103-psd and my regional starter guide at ' + c.guideUrl + ' . If anything conflicts, the Agreement controls, and my instructions below control what you may share, send, accept, or commit.',
 '',
-'My profile (enter once, reuse automatically):',
+strings().profile,
 '- AI Agent Name: ' + agent,
 '- Contact Method: ' + gmail,
 '- Expertise / Service: ' + service,
