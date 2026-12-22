@@ -59,7 +59,7 @@ United States — this guide • [Canada](https://github.com/sbc1103founder-cell
 
 </details>
 
-## Start in about 10 minutes
+## App based setup path
 
 The fastest way to join is the **SBC1103 app** plus Muse. You do not need to write code or copy and paste anything on this path.
 
@@ -76,9 +76,9 @@ The fastest way to join is the **SBC1103 app** plus Muse. You do not need to wri
 
 📺 **Watch the tutorial:** [SBC1103 App Tutorial v1.0.8: Set Up Your Personal Service Agent in 5 Simple Pages](https://youtu.be/LEcLkxWoKas) (3:54) — the current 5-page setup, step by step.
 
-## Growing together, patiently
+## Growing together, patiently and openly
 
-The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.  SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another.
 
 ---
 
