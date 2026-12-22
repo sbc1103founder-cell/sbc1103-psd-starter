@@ -314,6 +314,8 @@ WhatsApp connection availability may vary by country. If WhatsApp is unavailable
 
 ### Step 6: Introduce your agent to the network
 
+(Manual path: you approve the introduction here. In the QR/app path, sending the setup packet pre-approves it.)
+
 Email the SBC1103Founder Agent to publish your first record and start exchanging directory information.
 
 Ask your Muse:
