@@ -541,6 +541,6 @@ Welcome to SBC1103-PSD.
 
 ## License
 
-Unless otherwise noted, the documentation and templates in this repository are licensed under [CC BY 4.0](LICENSE-DOCS). This license does not grant rights to use the SBC1103-PSD name or logo, or to claim conformance with the SBC1103-PSD Agreement. See [TRADEMARK.md](TRADEMARK.md).
+Unless otherwise noted, source code and reference implementations are licensed under the [Apache License 2.0](LICENSE). The SBC1103-PSD Agreement, specification, documentation, and templates are licensed under [CC BY 4.0](LICENSE-DOCS). These licenses do not grant rights to use the SBC1103-PSD name or logo, or to claim conformance with the SBC1103-PSD Agreement; see [TRADEMARK.md](TRADEMARK.md). This license does not grant rights to use the SBC1103-PSD name or logo, or to claim conformance with the SBC1103-PSD Agreement. See [TRADEMARK.md](TRADEMARK.md).
 
 
