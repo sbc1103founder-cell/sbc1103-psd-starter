@@ -45,7 +45,7 @@ Guides coming soon.
 <details>
 <summary><b>Europe</b></summary>
 
-[European Union — all 27 member states](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) • United Kingdom • Switzerland • Norway • Iceland • Liechtenstein
+[European Union — all 27 member states](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu) • [United Kingdom](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-uk) • Switzerland • Norway • Iceland • Liechtenstein
 
 </details>
 
