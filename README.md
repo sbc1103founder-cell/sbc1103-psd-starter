@@ -38,7 +38,7 @@ United States — this guide • [Canada](https://github.com/sbc1103founder-cell
 <details>
 <summary><b>Middle East</b></summary>
 
-Guides coming soon.
+[Israel ישראל](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-israel) • Gulf states — guides coming soon.
 
 </details>
 
