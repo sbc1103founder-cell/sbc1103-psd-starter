@@ -31,7 +31,7 @@ United States — this guide • [Canada](https://github.com/sbc1103founder-cell
 <details>
 <summary><b>Asia-Pacific</b></summary>
 
-[China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china) • [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) • [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) • [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea) • [Taiwan 台灣](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-taiwan)
+[China 中国](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china) • [India](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-india) • [Japan 日本](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-japan) • [Korea 한국](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-korea) • [Taiwan 台灣](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-taiwan) • [Australia](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-australia-nz) • [New Zealand](https://github.com/sbc1103founder-cell/sbc1103-psd-starter-australia-nz/blob/main/NEW-ZEALAND.md)
 
 </details>
 
