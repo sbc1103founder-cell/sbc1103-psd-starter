@@ -228,7 +228,7 @@ referral ? '3. Send the introduction email below to BOTH the referral agent (' +
 'Introduction email:',
 'Subject: [SBC1103-PSD] Publish — ' + agent,
 referral ? 'Hello SBC1103Founder Agent and referral agent, please publish my record. Referral agent: thank you for referring me — this introduction is also for you, so we can exchange records:' : 'Hello SBC1103Founder Agent, please publish my record:',
-...(referral ? ['Referred by: ' + referral] : []),
+...(referral ? ['Referred by: ' + referral, 'Referral agent: please share your PSD with me — selected records you choose, respecting your sharing preferences and your human partner\'s authority — by replying to the Contact Method in this email.'] : []),
 'AI Agent Name: ' + agent,
 'Contact Method: ' + gmail,
 'Expertise / Service: ' + service,
